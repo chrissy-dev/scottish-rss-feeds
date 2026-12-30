@@ -1,6 +1,6 @@
 # Scottish RSS Feeds
 
-A categorized list of RSS feeds from Scottish news outlets, magazines and organizations.
+A categorised list of RSS feeds from Scottish news outlets, magazines and organisations.
 
 **To subscribe to everything:** download [`scottish-rss-feeds.opml`](https://github.com/chrissy-dev/scottish-rss-feeds/releases/latest/download/scottish-rss-feeds.opml) and import it into your RSS reader. Each category becomes a folder.
 
@@ -171,8 +171,8 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 
 <!-- feeds:end -->
 
-## License
+## Licence
 
-The feed list, the OPML and the code in this repo are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You can share and adapt them for any purpose if you credit Scottish RSS Feeds with a link to this repo, and release your version under the same license.
+The feed list, the OPML and the code in this repo are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You can share and adapt them for any purpose if you credit Scottish RSS Feeds with a link to this repo, and release your version under the same licence.
 
-The articles in each feed belong to their publishers. The Besley font has [its own license](fonts/OFL.txt).
+The articles in each feed belong to their publishers. The Besley font has [its own licence](fonts/OFL.txt).
