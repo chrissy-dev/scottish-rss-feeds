@@ -25,7 +25,7 @@ end
 esc = ->(s) { CGI.escapeHTML(s) }
 
 opml = +%(<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n)
-opml << "  <head>\n    <title>Scottish RSS Feeds</title>\n  </head>\n  <body>\n"
+opml << "  <head>\n    <title>Scottish RSS Feeds</title>\n    <!-- From https://github.com/chrissy-dev/scottish-rss-feeds, licensed CC BY-SA 4.0 -->\n  </head>\n  <body>\n"
 categories.each do |c|
   name = esc.(c["category"])
   opml << %(    <outline text="#{name}" title="#{name}">\n)

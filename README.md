@@ -170,3 +170,9 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 - [Sabhal Mòr Ostaig](https://www.smo.uhi.ac.uk/) ([RSS](https://www.smo.uhi.ac.uk/feed/))
 
 <!-- feeds:end -->
+
+## License
+
+The feed list, the OPML and the code in this repo are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You can share and adapt them for any purpose if you credit Scottish RSS Feeds with a link to this repo, and release your version under the same license.
+
+The articles in each feed belong to their publishers. The Besley font has [its own license](fonts/OFL.txt).

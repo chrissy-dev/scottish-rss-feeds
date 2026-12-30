@@ -156,6 +156,10 @@
   }
   .category li a:hover { color: var(--ink); text-decoration-color: currentColor; }
 
+  footer { padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--quiet); }
+  footer p + p { margin-top: .4rem; }
+
+  .feeds:has(.problem) { margin-bottom: 2rem; }
   .problem { max-width: 34rem; }
   .problem p + p { margin-top: .75rem; }
 
@@ -209,9 +213,15 @@
 </header>
 
 <main>
-  <noscript>
-    <p>Picking feeds needs JavaScript. You can still <a href="scottish-rss-feeds.opml" download>download the full list</a>.</p>
-  </noscript>
+  <div class="feeds">
+    <noscript>
+      <p>Picking feeds needs JavaScript. You can still <a href="scottish-rss-feeds.opml" download>download the full list</a>.</p>
+    </noscript>
+  </div>
+  <footer>
+    <p>Know a feed that’s missing or broken? <a href="https://github.com/chrissy-dev/scottish-rss-feeds/issues/new">Tell us on GitHub</a>.</p>
+    <p>You can reuse <a href="https://github.com/chrissy-dev/scottish-rss-feeds">this list</a> under the <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence.</p>
+  </footer>
 </main>
 
 <script type="module">
@@ -249,7 +259,7 @@ async function load() {
 }
 
 function showProblem() {
-  $("main").replaceChildren(el("div", { className: "problem" },
+  $(".feeds").replaceChildren(el("div", { className: "problem" },
     el("p", {}, "The feed list didn’t load. Reload the page to try again, or ",
       el("a", { href: FILE, download: "" }, "download the full list"), "."),
     ...(location.protocol === "file:"
@@ -264,7 +274,7 @@ function render() {
   const total = source.querySelectorAll("outline[xmlUrl]").length;
   const pickEvery = (on) => () => { eachFeed((f) => (f.box.checked = on)); update(); };
 
-  $("main").replaceChildren(
+  $(".feeds").replaceChildren(
     el("div", { className: "tools" },
       el("p", {}, `${total} feeds in ${plural(categories.length, "category", "categories")}`),
       el("button", { type: "button", onclick: pickEvery(true) }, "Select all"),

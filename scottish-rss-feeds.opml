@@ -2,6 +2,7 @@
 <opml version="2.0">
   <head>
     <title>Scottish RSS Feeds</title>
+    <!-- From https://github.com/chrissy-dev/scottish-rss-feeds, licensed CC BY-SA 4.0 -->
   </head>
   <body>
     <outline text="National" title="National">
