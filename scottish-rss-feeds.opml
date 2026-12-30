@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Scottish RSS Feeds</title>
+  </head>
+  <body>
+    <outline text="National" title="National">
+      <outline type="rss" text="BBC News Scotland" title="BBC News Scotland" xmlUrl="https://feeds.bbci.co.uk/news/scotland/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland"/>
+      <outline type="rss" text="Daily Record" title="Daily Record" xmlUrl="https://www.dailyrecord.co.uk/?service=rss" htmlUrl="https://www.dailyrecord.co.uk/"/>
+      <outline type="rss" text="Scottish Daily Express" title="Scottish Daily Express" xmlUrl="https://www.scottishdailyexpress.co.uk/?service=rss" htmlUrl="https://www.scottishdailyexpress.co.uk/"/>
+      <outline type="rss" text="STV News" title="STV News" xmlUrl="https://news.stv.tv/feed" htmlUrl="https://news.stv.tv/"/>
+      <outline type="rss" text="The Ferret" title="The Ferret" xmlUrl="https://www.theferret.scot/latest/rss/" htmlUrl="https://www.theferret.scot/"/>
+      <outline type="rss" text="The Herald" title="The Herald" xmlUrl="https://www.heraldscotland.com/news/rss/" htmlUrl="https://www.heraldscotland.com/"/>
+      <outline type="rss" text="The National" title="The National" xmlUrl="https://www.thenational.scot/news/rss/" htmlUrl="https://www.thenational.scot/"/>
+      <outline type="rss" text="The Scotsman" title="The Scotsman" xmlUrl="https://www.scotsman.com/rss" htmlUrl="https://www.scotsman.com/"/>
+      <outline type="rss" text="The Scottish Sun" title="The Scottish Sun" xmlUrl="https://www.thescottishsun.co.uk/feed/" htmlUrl="https://www.thescottishsun.co.uk/"/>
+    </outline>
+    <outline text="Regional: Edinburgh, Fife &amp; East" title="Regional: Edinburgh, Fife &amp; East">
+      <outline type="rss" text="BBC News Edinburgh, Fife &amp; East" title="BBC News Edinburgh, Fife &amp; East" xmlUrl="https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/edinburgh_east_and_fife"/>
+      <outline type="rss" text="Broughton Spurtle" title="Broughton Spurtle" xmlUrl="https://www.broughtonspurtle.org.uk/rss.xml" htmlUrl="https://www.broughtonspurtle.org.uk/"/>
+      <outline type="rss" text="Central Fife Times" title="Central Fife Times" xmlUrl="https://www.centralfifetimes.com/news/rss/" htmlUrl="https://www.centralfifetimes.com/"/>
+      <outline type="rss" text="Dunfermline Press" title="Dunfermline Press" xmlUrl="https://www.dunfermlinepress.com/news/rss/" htmlUrl="https://www.dunfermlinepress.com/"/>
+      <outline type="rss" text="East Lothian Courier" title="East Lothian Courier" xmlUrl="https://www.eastlothiancourier.com/news/rss/" htmlUrl="https://www.eastlothiancourier.com/"/>
+      <outline type="rss" text="Edinburgh Live" title="Edinburgh Live" xmlUrl="https://www.edinburghlive.co.uk/?service=rss" htmlUrl="https://www.edinburghlive.co.uk/"/>
+      <outline type="rss" text="Edinburgh News" title="Edinburgh News" xmlUrl="https://www.edinburghnews.scotsman.com/rss" htmlUrl="https://www.edinburghnews.scotsman.com/"/>
+      <outline type="rss" text="Fife Today" title="Fife Today" xmlUrl="https://www.fifetoday.co.uk/rss" htmlUrl="https://www.fifetoday.co.uk/"/>
+      <outline type="rss" text="Midlothian View" title="Midlothian View" xmlUrl="https://midlothianview.com/feed" htmlUrl="https://midlothianview.com/"/>
+      <outline type="rss" text="The Edinburgh Reporter" title="The Edinburgh Reporter" xmlUrl="https://theedinburghreporter.co.uk/feed/" htmlUrl="https://theedinburghreporter.co.uk/"/>
+    </outline>
+    <outline text="Regional: Glasgow &amp; West" title="Regional: Glasgow &amp; West">
+      <outline type="rss" text="Ayr Advertiser" title="Ayr Advertiser" xmlUrl="https://www.ayradvertiser.com/news/rss/" htmlUrl="https://www.ayradvertiser.com/"/>
+      <outline type="rss" text="BBC News Glasgow &amp; West" title="BBC News Glasgow &amp; West" xmlUrl="https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/glasgow_and_west"/>
+      <outline type="rss" text="Clydebank Post" title="Clydebank Post" xmlUrl="https://www.clydebankpost.co.uk/news/rss/" htmlUrl="https://www.clydebankpost.co.uk/"/>
+      <outline type="rss" text="Cumnock Chronicle" title="Cumnock Chronicle" xmlUrl="https://www.cumnockchronicle.com/news/rss/" htmlUrl="https://www.cumnockchronicle.com/"/>
+      <outline type="rss" text="Dumbarton and Vale of Leven Reporter" title="Dumbarton and Vale of Leven Reporter" xmlUrl="https://www.dumbartonreporter.co.uk/news/rss/" htmlUrl="https://www.dumbartonreporter.co.uk/"/>
+      <outline type="rss" text="East Renfrewshire News" title="East Renfrewshire News" xmlUrl="https://www.eastrennews.co.uk/news/rss/" htmlUrl="https://www.eastrennews.co.uk/"/>
+      <outline type="rss" text="Glasgow Live" title="Glasgow Live" xmlUrl="https://www.glasgowlive.co.uk/?service=rss" htmlUrl="https://www.glasgowlive.co.uk/"/>
+      <outline type="rss" text="Glasgow Times" title="Glasgow Times" xmlUrl="https://www.glasgowtimes.co.uk/news/rss/" htmlUrl="https://www.glasgowtimes.co.uk/"/>
+      <outline type="rss" text="GlasgowWorld" title="GlasgowWorld" xmlUrl="https://www.glasgowworld.com/rss" htmlUrl="https://www.glasgowworld.com/"/>
+      <outline type="rss" text="Greenock Telegraph" title="Greenock Telegraph" xmlUrl="https://www.greenocktelegraph.co.uk/news/rss/" htmlUrl="https://www.greenocktelegraph.co.uk/"/>
+      <outline type="rss" text="Helensburgh Advertiser" title="Helensburgh Advertiser" xmlUrl="https://www.helensburghadvertiser.co.uk/news/rss/" htmlUrl="https://www.helensburghadvertiser.co.uk/"/>
+      <outline type="rss" text="Irvine Times" title="Irvine Times" xmlUrl="https://www.irvinetimes.com/news/rss/" htmlUrl="https://www.irvinetimes.com/"/>
+      <outline type="rss" text="Largs and Millport Weekly News" title="Largs and Millport Weekly News" xmlUrl="https://www.largsandmillportnews.com/news/rss/" htmlUrl="https://www.largsandmillportnews.com/"/>
+      <outline type="rss" text="The Gazette (Paisley)" title="The Gazette (Paisley)" xmlUrl="https://www.the-gazette.co.uk/news/rss/" htmlUrl="https://www.the-gazette.co.uk/"/>
+    </outline>
+    <outline text="Regional: Highlands &amp; Islands" title="Regional: Highlands &amp; Islands">
+      <outline type="rss" text="BBC News Highlands &amp; Islands" title="BBC News Highlands &amp; Islands" xmlUrl="https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/highlands_and_islands"/>
+      <outline type="rss" text="Inverness Courier" title="Inverness Courier" xmlUrl="https://www.inverness-courier.co.uk/_api/rss/inverness-news-feed.xml" htmlUrl="https://www.inverness-courier.co.uk/"/>
+      <outline type="rss" text="John O&#39;Groat Journal" title="John O&#39;Groat Journal" xmlUrl="https://www.johnogroat-journal.co.uk/_api/rss/john-ogroat-news.xml" htmlUrl="https://www.johnogroat-journal.co.uk/"/>
+      <outline type="rss" text="Northern Times" title="Northern Times" xmlUrl="https://www.northern-times.co.uk/_api/rss/northern-times-news.xml" htmlUrl="https://www.northern-times.co.uk/"/>
+      <outline type="rss" text="Ross-shire Journal" title="Ross-shire Journal" xmlUrl="https://www.ross-shirejournal.co.uk/_api/rss/ross-shire-news-feed.xml" htmlUrl="https://www.ross-shirejournal.co.uk/"/>
+      <outline type="rss" text="Strathspey Herald" title="Strathspey Herald" xmlUrl="https://www.strathspey-herald.co.uk/_api/rss/strathspey-news-feed.xml" htmlUrl="https://www.strathspey-herald.co.uk/"/>
+      <outline type="rss" text="The Highland Times" title="The Highland Times" xmlUrl="https://thehighlandtimes.com/feed/" htmlUrl="https://thehighlandtimes.com/"/>
+      <outline type="rss" text="West Coast Today (Oban Times)" title="West Coast Today (Oban Times)" xmlUrl="https://www.westcoasttoday.co.uk/feed/" htmlUrl="https://www.westcoasttoday.co.uk/"/>
+    </outline>
+    <outline text="Regional: North East, Orkney &amp; Shetland" title="Regional: North East, Orkney &amp; Shetland">
+      <outline type="rss" text="BBC News North East, Orkney &amp; Shetland" title="BBC News North East, Orkney &amp; Shetland" xmlUrl="https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/north_east_orkney_and_shetland"/>
+      <outline type="rss" text="Grampian Online" title="Grampian Online" xmlUrl="https://www.grampianonline.co.uk/_api/rss/grampian-news-feed.xml" htmlUrl="https://www.grampianonline.co.uk/"/>
+      <outline type="rss" text="Northern Scot" title="Northern Scot" xmlUrl="https://www.northern-scot.co.uk/_api/rss/northern-scot-news-feed.xml" htmlUrl="https://www.northern-scot.co.uk/"/>
+      <outline type="rss" text="Press and Journal" title="Press and Journal" xmlUrl="https://www.pressandjournal.co.uk/feed/" htmlUrl="https://www.pressandjournal.co.uk/"/>
+      <outline type="rss" text="Shetland News" title="Shetland News" xmlUrl="https://www.shetnews.co.uk/feed/" htmlUrl="https://www.shetnews.co.uk/"/>
+      <outline type="rss" text="The Orcadian" title="The Orcadian" xmlUrl="https://orcadian.co.uk/feed/" htmlUrl="https://orcadian.co.uk/"/>
+      <outline type="rss" text="The Orkney News" title="The Orkney News" xmlUrl="https://theorkneynews.scot/feed/" htmlUrl="https://theorkneynews.scot/"/>
+      <outline type="rss" text="The Shetland Times" title="The Shetland Times" xmlUrl="https://www.shetlandtimes.co.uk/_api/rss/shetland-news-feed.xml" htmlUrl="https://www.shetlandtimes.co.uk/"/>
+    </outline>
+    <outline text="Regional: South" title="Regional: South">
+      <outline type="rss" text="BBC News South Scotland" title="BBC News South Scotland" xmlUrl="https://feeds.bbci.co.uk/news/scotland/south_scotland/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/south_scotland"/>
+      <outline type="rss" text="Border Telegraph" title="Border Telegraph" xmlUrl="https://www.bordertelegraph.com/news/rss/" htmlUrl="https://www.bordertelegraph.com/"/>
+      <outline type="rss" text="DGWGO (Dumfries &amp; Galloway)" title="DGWGO (Dumfries &amp; Galloway)" xmlUrl="https://www.dgwgo.com/feed/" htmlUrl="https://www.dgwgo.com/"/>
+      <outline type="rss" text="Peeblesshire News" title="Peeblesshire News" xmlUrl="https://www.peeblesshirenews.com/news/rss/" htmlUrl="https://www.peeblesshirenews.com/"/>
+    </outline>
+    <outline text="Regional: Tayside &amp; Central" title="Regional: Tayside &amp; Central">
+      <outline type="rss" text="Alloa and Hillfoots Advertiser" title="Alloa and Hillfoots Advertiser" xmlUrl="https://www.alloaadvertiser.com/news/rss/" htmlUrl="https://www.alloaadvertiser.com/"/>
+      <outline type="rss" text="BBC News Tayside &amp; Central" title="BBC News Tayside &amp; Central" xmlUrl="https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/tayside_and_central"/>
+      <outline type="rss" text="Falkirk Herald" title="Falkirk Herald" xmlUrl="https://www.falkirkherald.co.uk/rss" htmlUrl="https://www.falkirkherald.co.uk/"/>
+      <outline type="rss" text="Stirling News" title="Stirling News" xmlUrl="https://www.stirlingnews.co.uk/news/rss/" htmlUrl="https://www.stirlingnews.co.uk/"/>
+      <outline type="rss" text="The Courier" title="The Courier" xmlUrl="https://www.thecourier.co.uk/feed/" htmlUrl="https://www.thecourier.co.uk/"/>
+    </outline>
+    <outline text="Politics" title="Politics">
+      <outline type="rss" text="BBC Scotland Politics" title="BBC Scotland Politics" xmlUrl="https://feeds.bbci.co.uk/news/scotland/scotland_politics/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/scotland_politics"/>
+      <outline type="rss" text="Bella Caledonia" title="Bella Caledonia" xmlUrl="https://bellacaledonia.org.uk/feed/" htmlUrl="https://bellacaledonia.org.uk/"/>
+      <outline type="rss" text="Daily Record Politics" title="Daily Record Politics" xmlUrl="https://www.dailyrecord.co.uk/news/politics/?service=rss" htmlUrl="https://www.dailyrecord.co.uk/news/politics/"/>
+      <outline type="rss" text="Enlighten" title="Enlighten" xmlUrl="https://www.enlighten.scot/feed/" htmlUrl="https://www.enlighten.scot/"/>
+      <outline type="rss" text="SPICe Spotlight (Scottish Parliament research)" title="SPICe Spotlight (Scottish Parliament research)" xmlUrl="https://spice-spotlight.scot/feed/" htmlUrl="https://spice-spotlight.scot/"/>
+      <outline type="rss" text="STV News Politics" title="STV News Politics" xmlUrl="https://news.stv.tv/section/politics/feed" htmlUrl="https://news.stv.tv/section/politics"/>
+      <outline type="rss" text="The Herald Politics" title="The Herald Politics" xmlUrl="https://www.heraldscotland.com/politics/rss/" htmlUrl="https://www.heraldscotland.com/politics/"/>
+      <outline type="rss" text="The National Politics" title="The National Politics" xmlUrl="https://www.thenational.scot/politics/rss/" htmlUrl="https://www.thenational.scot/politics/"/>
+      <outline type="rss" text="The Scotsman Politics" title="The Scotsman Politics" xmlUrl="https://www.scotsman.com/news/politics/rss" htmlUrl="https://www.scotsman.com/news/politics"/>
+    </outline>
+    <outline text="Crime &amp; Justice" title="Crime &amp; Justice">
+      <outline type="rss" text="Glasgow Live Crime" title="Glasgow Live Crime" xmlUrl="https://www.glasgowlive.co.uk/all-about/crime/?service=rss" htmlUrl="https://www.glasgowlive.co.uk/all-about/crime"/>
+      <outline type="rss" text="Press and Journal Crime &amp; Courts" title="Press and Journal Crime &amp; Courts" xmlUrl="https://www.pressandjournal.co.uk/category/news/crime-courts/feed/" htmlUrl="https://www.pressandjournal.co.uk/category/news/crime-courts/"/>
+      <outline type="rss" text="STV News Crime" title="STV News Crime" xmlUrl="https://news.stv.tv/topic/crime/feed" htmlUrl="https://news.stv.tv/topic/crime"/>
+      <outline type="rss" text="The Courier Courts" title="The Courier Courts" xmlUrl="https://www.thecourier.co.uk/category/news/courts/feed/" htmlUrl="https://www.thecourier.co.uk/category/news/courts/"/>
+      <outline type="rss" text="The Herald Crime &amp; Courts" title="The Herald Crime &amp; Courts" xmlUrl="https://www.heraldscotland.com/news/crime/rss/" htmlUrl="https://www.heraldscotland.com/news/crime/"/>
+    </outline>
+    <outline text="Business &amp; Technology" title="Business &amp; Technology">
+      <outline type="rss" text="Daily Business" title="Daily Business" xmlUrl="https://dailybusinessgroup.co.uk/feed/" htmlUrl="https://dailybusinessgroup.co.uk/"/>
+      <outline type="rss" text="DIGIT" title="DIGIT" xmlUrl="https://www.digit.fyi/feed/" htmlUrl="https://www.digit.fyi/"/>
+      <outline type="rss" text="Futurescot" title="Futurescot" xmlUrl="https://futurescot.com/feed/" htmlUrl="https://futurescot.com/"/>
+      <outline type="rss" text="Scottish Business News" title="Scottish Business News" xmlUrl="https://scottishbusinessnews.net/feed/" htmlUrl="https://scottishbusinessnews.net/"/>
+      <outline type="rss" text="The Herald Business" title="The Herald Business" xmlUrl="https://www.heraldscotland.com/business_hq/rss/" htmlUrl="https://www.heraldscotland.com/business_hq/"/>
+      <outline type="rss" text="The Scotsman Business" title="The Scotsman Business" xmlUrl="https://www.scotsman.com/business/rss" htmlUrl="https://www.scotsman.com/business"/>
+    </outline>
+    <outline text="Sport" title="Sport">
+      <outline type="rss" text="BBC Sport Scotland" title="BBC Sport Scotland" xmlUrl="https://feeds.bbci.co.uk/sport/scotland/rss.xml" htmlUrl="https://www.bbc.co.uk/sport/scotland"/>
+      <outline type="rss" text="BBC Sport Scottish Football" title="BBC Sport Scottish Football" xmlUrl="https://feeds.bbci.co.uk/sport/football/scottish/rss.xml" htmlUrl="https://www.bbc.co.uk/sport/football/scottish"/>
+      <outline type="rss" text="Daily Record Sport" title="Daily Record Sport" xmlUrl="https://www.dailyrecord.co.uk/sport/?service=rss" htmlUrl="https://www.dailyrecord.co.uk/sport/"/>
+      <outline type="rss" text="Scottish Athletics" title="Scottish Athletics" xmlUrl="https://www.scottishathletics.org.uk/feed/" htmlUrl="https://www.scottishathletics.org.uk/"/>
+      <outline type="rss" text="STV Sport" title="STV Sport" xmlUrl="https://news.stv.tv/section/sport/feed" htmlUrl="https://news.stv.tv/section/sport"/>
+      <outline type="rss" text="The Herald Sport" title="The Herald Sport" xmlUrl="https://www.heraldscotland.com/sport/rss/" htmlUrl="https://www.heraldscotland.com/sport/"/>
+      <outline type="rss" text="The National Sport" title="The National Sport" xmlUrl="https://www.thenational.scot/sport/rss/" htmlUrl="https://www.thenational.scot/sport/"/>
+      <outline type="rss" text="The Scotsman Sport" title="The Scotsman Sport" xmlUrl="https://www.scotsman.com/sport/rss" htmlUrl="https://www.scotsman.com/sport"/>
+    </outline>
+    <outline text="Culture" title="Culture">
+      <outline type="rss" text="Books from Scotland" title="Books from Scotland" xmlUrl="https://booksfromscotland.com/feed/" htmlUrl="https://booksfromscotland.com/"/>
+      <outline type="rss" text="Corr Blimey" title="Corr Blimey" xmlUrl="https://corrblimey.uk/feed/" htmlUrl="https://corrblimey.uk/"/>
+      <outline type="rss" text="Scottish Field" title="Scottish Field" xmlUrl="https://www.scottishfield.co.uk/feed/" htmlUrl="https://www.scottishfield.co.uk/"/>
+      <outline type="rss" text="SNACK" title="SNACK" xmlUrl="https://snackmag.co.uk/feed/" htmlUrl="https://snackmag.co.uk/"/>
+      <outline type="rss" text="The National Culture" title="The National Culture" xmlUrl="https://www.thenational.scot/culture/rss/" htmlUrl="https://www.thenational.scot/culture/"/>
+    </outline>
+    <outline text="Environment &amp; Outdoors" title="Environment &amp; Outdoors">
+      <outline type="rss" text="Scotland&#39;s Nature (NatureScot)" title="Scotland&#39;s Nature (NatureScot)" xmlUrl="https://scotlandsnature.wordpress.com/feed/" htmlUrl="https://scotlandsnature.wordpress.com/"/>
+      <outline type="rss" text="Scottish Wildlife Trust" title="Scottish Wildlife Trust" xmlUrl="https://scottishwildlifetrust.org.uk/feed/" htmlUrl="https://scottishwildlifetrust.org.uk/"/>
+      <outline type="rss" text="ScotWays" title="ScotWays" xmlUrl="https://scotways.com/feed/" htmlUrl="https://scotways.com/"/>
+      <outline type="rss" text="Trees for Life" title="Trees for Life" xmlUrl="https://treesforlife.org.uk/feed/" htmlUrl="https://treesforlife.org.uk/"/>
+      <outline type="rss" text="Walkhighlands" title="Walkhighlands" xmlUrl="https://www.walkhighlands.co.uk/news/feed/" htmlUrl="https://www.walkhighlands.co.uk/news/"/>
+    </outline>
+    <outline text="Gaelic" title="Gaelic">
+      <outline type="rss" text="BBC Naidheachdan" title="BBC Naidheachdan" xmlUrl="https://feeds.bbci.co.uk/naidheachdan/rss.xml" htmlUrl="https://www.bbc.co.uk/naidheachdan"/>
+      <outline type="rss" text="Bòrd na Gàidhlig" title="Bòrd na Gàidhlig" xmlUrl="https://www.gaidhlig.scot/gd/feed/" htmlUrl="https://www.gaidhlig.scot/gd/"/>
+      <outline type="rss" text="Sabhal Mòr Ostaig" title="Sabhal Mòr Ostaig" xmlUrl="https://www.smo.uhi.ac.uk/feed/" htmlUrl="https://www.smo.uhi.ac.uk/"/>
+    </outline>
+  </body>
+</opml>
