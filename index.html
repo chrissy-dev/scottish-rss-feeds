@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scottish RSS feeds: make your own OPML</title>
+<meta name="description" content="Pick the Scottish news, politics, sport and culture feeds you want and download them as one OPML file for your RSS reader.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%2318243a' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23005eb8' fill-opacity='.7' d='M3 0h5v16H3zM0 3h16v5H0z'/%3E%3Cpath fill='%23e3b92f' d='M11 0h1v16h-1zM0 11h16v1H0z'/%3E%3C/svg%3E">
+<style>
+  @font-face {
+    font-family: Besley;
+    src: url("fonts/besley-latin.woff2") format("woff2");
+    font-weight: 400 900;
+    font-display: swap;
+  }
+
+  :root {
+    color-scheme: light dark;
+    --page: #e9eeef;
+    --ink: #18243a;
+    --quiet: #51607a;
+    --rule: #c5cfd4;
+    --action: #005eb8;
+    --label: #fbfcfc;
+    --label-ink: #18243a;
+    --label-quiet: #51607a;
+    --thread: 2px; /* one thread of cloth; the script reads this */
+    --gutter: 6rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0c131f;
+      --ink: #e9eeef;
+      --quiet: #a9b7c6;
+      --rule: #2f3d52;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    display: grid;
+    grid-template-columns: minmax(22rem, 38%) 1fr;
+    background: var(--page);
+    color: var(--ink);
+    font: 1rem/1.45 system-ui, sans-serif;
+  }
+  h1, h2 { font-family: Besley, Rockwell, serif; text-wrap: balance; }
+  a { color: inherit; }
+  button { font: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid #e3b92f; outline-offset: 2px; box-shadow: 0 0 0 2px var(--label-ink); }
+
+  /* The cloth */
+  .cloth {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    display: grid;
+    align-items: center;
+    padding: 2rem;
+  }
+  .weave {
+    position: absolute;
+    inset: 0;
+    width: calc(100% + 16px); /* the extra is the fringe */
+    height: 100%;
+    pointer-events: none;
+  }
+  .label {
+    position: relative;
+    justify-self: center;
+    width: 100%;
+    max-width: 25rem;
+    padding: 2rem 1.75rem 1.75rem;
+    background: var(--label);
+    color: var(--label-ink);
+    outline: 1.5px dashed #9fb0bd; /* the stitching */
+    outline-offset: -8px;
+    box-shadow: 0 1px 0 #0006, 0 3px 10px #0005;
+  }
+  h1 { font-size: 2.5rem; font-weight: 800; line-height: 1.02; letter-spacing: -.02em; }
+  .label p { margin-top: .9rem; text-wrap: pretty; }
+  .action { margin-top: 1.5rem; }
+  .action .count { margin: 0 0 .6rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .action .status { margin-top: .75rem; font-size: .9375rem; color: var(--label-quiet); }
+  .action .status:empty { display: none; }
+  .download {
+    width: 100%;
+    padding: .8rem 1rem;
+    border: 0;
+    border-radius: 3px;
+    background: var(--action);
+    color: #fff;
+    font-weight: 650;
+  }
+  .download:hover { background: #004a93; }
+  .download:disabled { background: #dfe5e8; color: #51607a; cursor: not-allowed; }
+  .strip { display: none; }
+
+  /* The feeds */
+  main { padding: 2.5rem 2.5rem 5rem var(--gutter); min-width: 0; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-bottom: 2rem; }
+  .tools p { margin-right: auto; color: var(--quiet); }
+  .tools button {
+    padding: .35rem 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  .tools button:hover { text-decoration-thickness: 2px; }
+
+  .category { position: relative; padding-bottom: 2.25rem; }
+  .category::before { /* the same stripe, at the same width, as in the cloth */
+    content: "";
+    position: absolute;
+    top: .2rem;
+    bottom: 2.25rem;
+    right: calc(100% + .9rem);
+    width: max(3px, calc(var(--threads) * var(--thread)));
+    max-width: calc(var(--gutter) - 2.2rem); /* stay clear of the fringe */
+    background: var(--colour);
+    transition: width .3s ease-out;
+  }
+  .category h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .category h2 label { flex: 1; }
+  .tally { font: .9375rem system-ui, sans-serif; color: var(--quiet); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  label { display: flex; gap: .6rem; cursor: pointer; }
+  input[type="checkbox"] { flex: none; width: 1.125rem; height: 1.125rem; margin: .17em 0 0; accent-color: var(--action); cursor: inherit; }
+  .category ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16.5rem), 1fr));
+    gap: .7rem 1.5rem;
+    padding: .9rem 0 0;
+    list-style: none;
+  }
+  .category li a {
+    display: inline-block;
+    margin-left: 1.725rem;
+    padding: .1rem 0;
+    color: var(--quiet);
+    font-size: .875rem;
+    text-decoration-color: var(--rule);
+    text-underline-offset: .2em;
+  }
+  .category li a:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+  .problem { max-width: 34rem; }
+  .problem p + p { margin-top: .75rem; }
+
+  @media (max-width: 860px), (max-height: 520px) {
+    :root { --gutter: 2.75rem; }
+    body { display: block; padding-bottom: 8.5rem; }
+    .cloth { position: relative; height: auto; padding: 1.75rem 1.25rem 2rem; }
+    .weave { width: 100%; height: calc(100% + 16px); }
+    .label { max-width: 30rem; padding: 1.75rem 1.5rem; }
+    h1 { font-size: 2.125rem; }
+    main { padding: 2.75rem 1.25rem 2rem var(--gutter); }
+    .tools p { flex-basis: 100%; }
+    .category::before { width: max(3px, calc(var(--threads) * var(--thread) / 2)); right: calc(100% + .7rem); max-width: 1.75rem; }
+    .action {
+      position: fixed;
+      z-index: 1;
+      inset: auto 0 0;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 0 1rem;
+      padding: 0 1.25rem max(.75rem, env(safe-area-inset-bottom));
+      background: var(--label);
+      box-shadow: 0 -2px 10px #0003;
+    }
+    .action .count { margin: 0; }
+    .action .status { grid-column: 1 / -1; margin-top: .5rem; }
+    .download { width: auto; padding: .7rem 1.1rem; }
+    .strip { display: block; grid-column: 1 / -1; width: calc(100% + 2.5rem); height: 12px; margin: 0 -1.25rem .75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .category::before { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cloth">
+  <canvas class="weave" aria-hidden="true"></canvas>
+  <div class="label">
+    <h1>Scottish RSS feeds</h1>
+    <p>Pick your feeds and download them as one OPML file, ready to import into your RSS reader.</p>
+    <p>Each category has its own thread colour. The more feeds you pick, the wider its stripe.</p>
+    <div class="action">
+      <canvas class="strip" aria-hidden="true"></canvas>
+      <p class="count">No feeds picked yet</p>
+      <button class="download" type="button" disabled>Download OPML</button>
+      <p class="status" role="status"></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <noscript>
+    <p>Picking feeds needs JavaScript. You can still <a href="scottish-rss-feeds.opml" download>download the full list</a>.</p>
+  </noscript>
+</main>
+
+<script type="module">
+const FILE = "scottish-rss-feeds.opml";
+const STARTS_PICKED = "National";
+
+// Thread colours, given to categories in the order they appear in the OPML.
+const COLOURS = [
+  "#1f6fc4", "#2f8a86", "#8a9a35", "#8c6bb1", "#4aa3c7", "#9a6436", "#4f9a5b",
+  "#c0322f", "#8d99a8", "#5d62b5", "#b5d8e8", "#d9a02b", "#e0702f", "#cf4f86", "#1f7a4d", "#ecd04a",
+];
+const GROUND = "#18243a";
+const UNDYED = "#cfd6d6";
+const THREADS_PER_FEED = 2;
+
+const $ = (selector) => document.querySelector(selector);
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const el = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+
+let source;          // the full OPML document
+let categories = []; // { name, colour, all, tally, section, feeds: [{ url, box }], width }
+
+/* Loading */
+
+async function load() {
+  const response = await fetch(FILE);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const doc = new DOMParser().parseFromString(await response.text(), "text/xml");
+  if (doc.querySelector("parsererror")) throw new Error("The OPML is not valid XML");
+  return doc;
+}
+
+function showProblem() {
+  $("main").replaceChildren(el("div", { className: "problem" },
+    el("p", {}, "The feed list didn’t load. Reload the page to try again, or ",
+      el("a", { href: FILE, download: "" }, "download the full list"), "."),
+    ...(location.protocol === "file:"
+      ? [el("p", {}, "This page can’t read the list when it’s opened straight from a folder. Run ",
+          el("code", {}, "python3 -m http.server"), " in the project folder and open localhost:8000.")]
+      : [])));
+}
+
+/* Feed list */
+
+function render() {
+  const total = source.querySelectorAll("outline[xmlUrl]").length;
+  const pickEvery = (on) => () => { eachFeed((f) => (f.box.checked = on)); update(); };
+
+  $("main").replaceChildren(
+    el("div", { className: "tools" },
+      el("p", {}, `${total} feeds in ${plural(categories.length, "category", "categories")}`),
+      el("button", { type: "button", onclick: pickEvery(true) }, "Select all"),
+      el("button", { type: "button", onclick: pickEvery(false) }, "Clear all")),
+    ...categories.map((c) => c.section));
+}
+
+function makeCategory(outline, index) {
+  const name = outline.getAttribute("text");
+  const feeds = [];
+  const items = [...outline.children].map((node) => {
+    const title = node.getAttribute("text");
+    const site = node.getAttribute("htmlUrl");
+    const host = new URL(site).hostname.replace(/^www\./, "");
+    const box = el("input", { type: "checkbox", checked: name === STARTS_PICKED, onchange: () => update() });
+    feeds.push({ url: node.getAttribute("xmlUrl"), box });
+    return el("li", {},
+      el("label", {}, box, el("span", {}, title)),
+      el("a", { href: site, target: "_blank", rel: "noopener", ariaLabel: `${host}, visit ${title}` }, host));
+  });
+
+  const all = el("input", { type: "checkbox" });
+  all.onchange = () => { feeds.forEach((f) => (f.box.checked = all.checked)); update(); };
+
+  const id = `category-${index}`;
+  const tally = el("span", { className: "tally" });
+  const section = el("section", { className: "category" },
+    el("h2", {}, el("label", {}, all, el("span", { id }, name)), tally),
+    el("ul", {}, ...items));
+  section.setAttribute("aria-labelledby", id);
+  const colour = COLOURS[index % COLOURS.length];
+  section.style.setProperty("--colour", colour);
+  return { name, colour, all, tally, section, feeds, width: 0 };
+}
+
+const eachFeed = (fn) => categories.forEach((c) => c.feeds.forEach(fn));
+const picked = (c) => c.feeds.filter((f) => f.box.checked).length;
+
+function update() {
+  let feedCount = 0;
+  let categoryCount = 0;
+  for (const c of categories) {
+    const n = picked(c);
+    feedCount += n;
+    categoryCount += n > 0;
+    c.all.checked = n === c.feeds.length;
+    c.all.indeterminate = n > 0 && n < c.feeds.length;
+    c.tally.textContent = `${n} of ${c.feeds.length}`;
+    c.section.style.setProperty("--threads", n * THREADS_PER_FEED);
+  }
+  $(".count").textContent = feedCount
+    ? `${plural(feedCount, "feed", "feeds")} in ${plural(categoryCount, "category", "categories")}`
+    : "No feeds picked yet";
+  $(".download").disabled = !feedCount;
+  $(".status").textContent = "";
+  weave();
+}
+
+/* Export */
+
+function buildOpml() {
+  const wanted = new Set();
+  eachFeed((f) => f.box.checked && wanted.add(f.url));
+
+  const doc = source.cloneNode(true);
+  const remove = (node) => {
+    if (node.previousSibling?.nodeType === Node.TEXT_NODE) node.previousSibling.remove(); // its indent
+    node.remove();
+  };
+  for (const category of [...doc.querySelectorAll("body > outline")]) {
+    for (const feed of [...category.children]) {
+      if (!wanted.has(feed.getAttribute("xmlUrl"))) remove(feed);
+    }
+    if (!category.children.length) remove(category);
+  }
+  const xml = new XMLSerializer().serializeToString(doc.documentElement);
+  return { xml: `<?xml version="1.0" encoding="UTF-8"?>\n${xml}\n`, count: wanted.size };
+}
+
+$(".download").onclick = () => {
+  const { xml, count } = buildOpml();
+  const href = URL.createObjectURL(new Blob([xml], { type: "text/x-opml" }));
+  el("a", { href, download: "my-scottish-rss-feeds.opml" }).click();
+  setTimeout(() => URL.revokeObjectURL(href), 10_000);
+  $(".status").textContent = `Downloaded ${plural(count, "feed", "feeds")}. Now import the file in your RSS reader.`;
+};
+
+/* Cloth: a real 2/2 twill. Warp and weft share one mirrored sequence of threads, as in a tartan sett. */
+
+const canvases = [$(".weave"), $(".strip")];
+const narrow = matchMedia("(max-width: 860px), (max-height: 520px)");
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+let frame;
+
+function weave() {
+  cancelAnimationFrame(frame);
+  const from = categories.map((c) => c.width);
+  const to = categories.map((c) => picked(c) * THREADS_PER_FEED);
+  const start = performance.now();
+  const step = (now) => {
+    const t = still.matches ? 1 : Math.min(1, Math.max(0, now - start) / 300);
+    const eased = 1 - (1 - t) ** 3;
+    categories.forEach((c, i) => (c.width = from[i] + (to[i] - from[i]) * eased));
+    drawAll();
+    if (t < 1) frame = requestAnimationFrame(step);
+  };
+  frame = requestAnimationFrame(step);
+}
+
+function sett() {
+  const stripes = categories.filter((c) => Math.round(c.width) > 0);
+  if (!stripes.length) return Array(4).fill(UNDYED);
+  const half = Array(12).fill(GROUND);
+  for (const c of stripes) {
+    half.push(...Array(Math.round(c.width)).fill(c.colour), ...Array(4).fill(GROUND));
+  }
+  while (half.length % 2) half.push(GROUND); // keeps the twill unbroken between repeats
+  return [...half, ...half.toReversed()];
+}
+
+function drawAll() {
+  const threads = sett();
+  const size = threads.length;
+  const colours = threads.map(rgb);
+  const tile = el("canvas", { width: size, height: size });
+  const image = new ImageData(size, size);
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) {
+      const warp = (x + y) % 4 < 2;
+      const [r, g, b] = colours[warp ? x : y];
+      const shade = warp ? 1 : 0.86;
+      image.data.set([r * shade, g * shade, b * shade, 255], (y * size + x) * 4);
+    }
+  }
+  tile.getContext("2d").putImageData(image, 0, 0);
+  canvases.forEach((canvas) => draw(canvas, tile, threads));
+}
+
+function draw(canvas, tile, threads) {
+  const { clientWidth: width, clientHeight: height } = canvas;
+  if (!width) return;
+  const density = Math.ceil(devicePixelRatio);
+  const thread = parseFloat(getComputedStyle(canvas).getPropertyValue("--thread"));
+  if (canvas.width !== width * density || canvas.height !== height * density) {
+    canvas.width = width * density;
+    canvas.height = height * density;
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(density, 0, 0, density, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.imageSmoothingEnabled = false;
+
+  const fringed = canvas.matches(".weave");
+  const right = fringed && !narrow.matches ? width - 16 : width;
+  const bottom = fringed && narrow.matches ? height - 16 : height;
+  const repeat = tile.width * thread;
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(0, 0, right, bottom);
+  ctx.clip();
+  for (let y = 0; y < bottom; y += repeat) {
+    for (let x = 0; x < right; x += repeat) ctx.drawImage(tile, x, y, repeat, repeat);
+  }
+  ctx.restore();
+
+  if (!fringed) return;
+  const edge = narrow.matches ? right : bottom;
+  for (let i = 0; i * thread < edge; i += 2) {
+    const length = 6 + ((i * 7919) % 10); // uneven, but the same every time
+    ctx.fillStyle = threads[i % threads.length];
+    if (narrow.matches) ctx.fillRect(i * thread, bottom, thread, length);
+    else ctx.fillRect(right, i * thread, length, thread);
+  }
+}
+
+/* Start */
+
+try {
+  source = await load();
+  categories = [...source.querySelectorAll("body > outline")].map(makeCategory);
+  render();
+  update();
+} catch (error) {
+  console.error(error);
+  showProblem();
+}
+const resized = new ResizeObserver(drawAll);
+canvases.forEach((canvas) => resized.observe(canvas));
+</script>
+</body>
+</html>

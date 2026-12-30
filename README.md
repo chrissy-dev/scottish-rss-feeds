@@ -4,6 +4,8 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 
 **To subscribe to everything:** download [`scottish-rss-feeds.opml`](scottish-rss-feeds.opml) and import it into your RSS reader. Each category becomes a folder.
 
+**To pick your own feeds:** [`index.html`](index.html) is a page that makes an OPML file from only the feeds you choose. To try it on your computer, run `python3 -m http.server` in this folder and open <http://localhost:8000>.
+
 **To suggest a feed:** edit [`feeds.yml`](feeds.yml), then run `ruby scripts/build.rb` to regenerate the OPML and the list below. Run `ruby scripts/check.rb` to test that every feed works. Both scripts need only Ruby 3.1 or later.
 
 <!-- feeds:start -->
