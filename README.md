@@ -17,7 +17,7 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 - [The Ferret](https://www.theferret.scot/) ([RSS](https://www.theferret.scot/latest/rss/))
 - [The Herald](https://www.heraldscotland.com/) ([RSS](https://www.heraldscotland.com/news/rss/))
 - [The National](https://www.thenational.scot/) ([RSS](https://www.thenational.scot/news/rss/))
-- [The Scotsman](https://www.scotsman.com/) ([RSS](https://www.scotsman.com/rss))
+- [The Scotsman](https://www.scotsman.com/) ([RSS](https://www.scotsman.com/news/rss))
 - [The Scottish Sun](https://www.thescottishsun.co.uk/) ([RSS](https://www.thescottishsun.co.uk/feed/))
 
 ## Regional: Edinburgh, Fife & East
@@ -28,7 +28,7 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 - [Dunfermline Press](https://www.dunfermlinepress.com/) ([RSS](https://www.dunfermlinepress.com/news/rss/))
 - [East Lothian Courier](https://www.eastlothiancourier.com/) ([RSS](https://www.eastlothiancourier.com/news/rss/))
 - [Edinburgh Live](https://www.edinburghlive.co.uk/) ([RSS](https://www.edinburghlive.co.uk/?service=rss))
-- [Edinburgh News](https://www.edinburghnews.scotsman.com/) ([RSS](https://www.edinburghnews.scotsman.com/rss))
+- [Edinburgh News](https://www.edinburghnews.scotsman.com/) ([RSS](https://www.edinburghnews.scotsman.com/news/rss))
 - [Fife Today](https://www.fifetoday.co.uk/) ([RSS](https://www.fifetoday.co.uk/rss))
 - [Midlothian View](https://midlothianview.com/) ([RSS](https://midlothianview.com/feed))
 - [The Edinburgh Reporter](https://theedinburghreporter.co.uk/) ([RSS](https://theedinburghreporter.co.uk/feed/))
@@ -83,7 +83,7 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 
 - [Alloa and Hillfoots Advertiser](https://www.alloaadvertiser.com/) ([RSS](https://www.alloaadvertiser.com/news/rss/))
 - [BBC News Tayside & Central](https://www.bbc.co.uk/news/scotland/tayside_and_central) ([RSS](https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml))
-- [Falkirk Herald](https://www.falkirkherald.co.uk/) ([RSS](https://www.falkirkherald.co.uk/rss))
+- [Falkirk Herald](https://www.falkirkherald.co.uk/) ([RSS](https://www.falkirkherald.co.uk/news/rss))
 - [Stirling News](https://www.stirlingnews.co.uk/) ([RSS](https://www.stirlingnews.co.uk/news/rss/))
 - [The Courier](https://www.thecourier.co.uk/) ([RSS](https://www.thecourier.co.uk/feed/))
 
@@ -106,6 +106,24 @@ A categorized list of RSS feeds from Scottish news outlets, magazines and organi
 - [STV News Crime](https://news.stv.tv/topic/crime) ([RSS](https://news.stv.tv/topic/crime/feed))
 - [The Courier Courts](https://www.thecourier.co.uk/category/news/courts/) ([RSS](https://www.thecourier.co.uk/category/news/courts/feed/))
 - [The Herald Crime & Courts](https://www.heraldscotland.com/news/crime/) ([RSS](https://www.heraldscotland.com/news/crime/rss/))
+
+## Public Services
+
+- [City of Edinburgh Council](https://www.edinburgh.gov.uk/news) ([RSS](https://www.edinburgh.gov.uk/rss/news))
+- [Highland Council](https://www.highland.gov.uk/news) ([RSS](https://www.highland.gov.uk/rss/news))
+- [NHS Greater Glasgow and Clyde](https://www.nhsggc.scot/) ([RSS](https://www.nhsggc.scot/feed/))
+- [NHS Lanarkshire](https://www.nhslanarkshire.scot.nhs.uk/) ([RSS](https://www.nhslanarkshire.scot.nhs.uk/feed/))
+- [NHS Lothian](https://news.nhslothian.scot/) ([RSS](https://news.nhslothian.scot/feed/))
+- [North Lanarkshire Council](https://www.northlanarkshire.gov.uk/news) ([RSS](https://www.northlanarkshire.gov.uk/news/rss.xml))
+
+## Weather Warnings
+
+- [Met Office: Central, Tayside & Fife](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ta))
+- [Met Office: Grampian](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/gr))
+- [Met Office: Highlands & Eilean Siar](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/he))
+- [Met Office: Lothian, Borders & Dumfries](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/dg))
+- [Met Office: Orkney & Shetland](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/os))
+- [Met Office: Strathclyde](https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) ([RSS](https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/st))
 
 ## Business & Technology
 

@@ -20,7 +20,8 @@ def fetch(url, ipv4: false, hops: 5)
   fetch(URI.join(url, res["location"]).to_s, ipv4: ipv4, hops: hops - 1)
 end
 
-def problem(url)
+def problem(feed)
+  url = feed["url"]
   # Some sites advertise a dead IPv6 address, so retry timeouts over IPv4.
   res = begin
     fetch(url)
@@ -31,6 +32,7 @@ def problem(url)
   root = REXML::Document.new(res.body).root
   return "not RSS or Atom" unless root && %w[rss feed RDF].include?(root.name)
   items = REXML::XPath.match(root, "//*[local-name()='item' or local-name()='entry']")
+  return if feed["may_be_empty"]
   return "no items" if items.empty?
   dates = items.flat_map { |i| i.elements.to_a }
                .select { |e| %w[pubDate published updated date].include?(e.name) }
@@ -46,7 +48,7 @@ queue = Queue.new
 feeds.each { |f| queue << f }
 queue.close
 bad = Queue.new
-Array.new(16) { Thread.new { while (f = queue.pop); (p = problem(f["url"])) && bad << [f, p]; end } }.each(&:join)
+Array.new(16) { Thread.new { while (f = queue.pop); (p = problem(f)) && bad << [f, p]; end } }.each(&:join)
 
 puts "#{feeds.size - bad.size} of #{feeds.size} feeds OK"
 until bad.empty?

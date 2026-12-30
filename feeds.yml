@@ -1,5 +1,6 @@
 # Source of truth for the feed list. After editing, run: ruby scripts/build.rb
 # One category per feed. Topic beats place: a Glasgow football feed goes in Sport.
+# Add may_be_empty: true to feeds that often have no items, such as weather warnings.
 
 - category: National
   feeds:
@@ -10,7 +11,7 @@
     - { name: The Ferret, site: "https://www.theferret.scot/", url: "https://www.theferret.scot/latest/rss/" }
     - { name: The Herald, site: "https://www.heraldscotland.com/", url: "https://www.heraldscotland.com/news/rss/" }
     - { name: The National, site: "https://www.thenational.scot/", url: "https://www.thenational.scot/news/rss/" }
-    - { name: The Scotsman, site: "https://www.scotsman.com/", url: "https://www.scotsman.com/rss" }
+    - { name: The Scotsman, site: "https://www.scotsman.com/", url: "https://www.scotsman.com/news/rss" }
     - { name: The Scottish Sun, site: "https://www.thescottishsun.co.uk/", url: "https://www.thescottishsun.co.uk/feed/" }
 
 - category: "Regional: Edinburgh, Fife & East"
@@ -21,7 +22,7 @@
     - { name: Dunfermline Press, site: "https://www.dunfermlinepress.com/", url: "https://www.dunfermlinepress.com/news/rss/" }
     - { name: East Lothian Courier, site: "https://www.eastlothiancourier.com/", url: "https://www.eastlothiancourier.com/news/rss/" }
     - { name: Edinburgh Live, site: "https://www.edinburghlive.co.uk/", url: "https://www.edinburghlive.co.uk/?service=rss" }
-    - { name: Edinburgh News, site: "https://www.edinburghnews.scotsman.com/", url: "https://www.edinburghnews.scotsman.com/rss" }
+    - { name: Edinburgh News, site: "https://www.edinburghnews.scotsman.com/", url: "https://www.edinburghnews.scotsman.com/news/rss" }
     - { name: Fife Today, site: "https://www.fifetoday.co.uk/", url: "https://www.fifetoday.co.uk/rss" }
     - { name: Midlothian View, site: "https://midlothianview.com/", url: "https://midlothianview.com/feed" }
     - { name: The Edinburgh Reporter, site: "https://theedinburghreporter.co.uk/", url: "https://theedinburghreporter.co.uk/feed/" }
@@ -76,7 +77,7 @@
   feeds:
     - { name: Alloa and Hillfoots Advertiser, site: "https://www.alloaadvertiser.com/", url: "https://www.alloaadvertiser.com/news/rss/" }
     - { name: BBC News Tayside & Central, site: "https://www.bbc.co.uk/news/scotland/tayside_and_central", url: "https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml" }
-    - { name: Falkirk Herald, site: "https://www.falkirkherald.co.uk/", url: "https://www.falkirkherald.co.uk/rss" }
+    - { name: Falkirk Herald, site: "https://www.falkirkherald.co.uk/", url: "https://www.falkirkherald.co.uk/news/rss" }
     - { name: Stirling News, site: "https://www.stirlingnews.co.uk/", url: "https://www.stirlingnews.co.uk/news/rss/" }
     - { name: The Courier, site: "https://www.thecourier.co.uk/", url: "https://www.thecourier.co.uk/feed/" }
 
@@ -99,6 +100,24 @@
     - { name: STV News Crime, site: "https://news.stv.tv/topic/crime", url: "https://news.stv.tv/topic/crime/feed" }
     - { name: The Courier Courts, site: "https://www.thecourier.co.uk/category/news/courts/", url: "https://www.thecourier.co.uk/category/news/courts/feed/" }
     - { name: The Herald Crime & Courts, site: "https://www.heraldscotland.com/news/crime/", url: "https://www.heraldscotland.com/news/crime/rss/" }
+
+- category: Public Services
+  feeds:
+    - { name: City of Edinburgh Council, site: "https://www.edinburgh.gov.uk/news", url: "https://www.edinburgh.gov.uk/rss/news" }
+    - { name: Highland Council, site: "https://www.highland.gov.uk/news", url: "https://www.highland.gov.uk/rss/news" }
+    - { name: NHS Greater Glasgow and Clyde, site: "https://www.nhsggc.scot/", url: "https://www.nhsggc.scot/feed/" }
+    - { name: NHS Lanarkshire, site: "https://www.nhslanarkshire.scot.nhs.uk/", url: "https://www.nhslanarkshire.scot.nhs.uk/feed/" }
+    - { name: NHS Lothian, site: "https://news.nhslothian.scot/", url: "https://news.nhslothian.scot/feed/" }
+    - { name: North Lanarkshire Council, site: "https://www.northlanarkshire.gov.uk/news", url: "https://www.northlanarkshire.gov.uk/news/rss.xml" }
+
+- category: Weather Warnings
+  feeds:
+    - { name: "Met Office: Central, Tayside & Fife", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ta", may_be_empty: true }
+    - { name: "Met Office: Grampian", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/gr", may_be_empty: true }
+    - { name: "Met Office: Highlands & Eilean Siar", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/he", may_be_empty: true }
+    - { name: "Met Office: Lothian, Borders & Dumfries", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/dg", may_be_empty: true }
+    - { name: "Met Office: Orkney & Shetland", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/os", may_be_empty: true }
+    - { name: "Met Office: Strathclyde", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/st", may_be_empty: true }
 
 - category: Business & Technology
   feeds:

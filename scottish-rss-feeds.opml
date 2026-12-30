@@ -12,7 +12,7 @@
       <outline type="rss" text="The Ferret" title="The Ferret" xmlUrl="https://www.theferret.scot/latest/rss/" htmlUrl="https://www.theferret.scot/"/>
       <outline type="rss" text="The Herald" title="The Herald" xmlUrl="https://www.heraldscotland.com/news/rss/" htmlUrl="https://www.heraldscotland.com/"/>
       <outline type="rss" text="The National" title="The National" xmlUrl="https://www.thenational.scot/news/rss/" htmlUrl="https://www.thenational.scot/"/>
-      <outline type="rss" text="The Scotsman" title="The Scotsman" xmlUrl="https://www.scotsman.com/rss" htmlUrl="https://www.scotsman.com/"/>
+      <outline type="rss" text="The Scotsman" title="The Scotsman" xmlUrl="https://www.scotsman.com/news/rss" htmlUrl="https://www.scotsman.com/"/>
       <outline type="rss" text="The Scottish Sun" title="The Scottish Sun" xmlUrl="https://www.thescottishsun.co.uk/feed/" htmlUrl="https://www.thescottishsun.co.uk/"/>
     </outline>
     <outline text="Regional: Edinburgh, Fife &amp; East" title="Regional: Edinburgh, Fife &amp; East">
@@ -22,7 +22,7 @@
       <outline type="rss" text="Dunfermline Press" title="Dunfermline Press" xmlUrl="https://www.dunfermlinepress.com/news/rss/" htmlUrl="https://www.dunfermlinepress.com/"/>
       <outline type="rss" text="East Lothian Courier" title="East Lothian Courier" xmlUrl="https://www.eastlothiancourier.com/news/rss/" htmlUrl="https://www.eastlothiancourier.com/"/>
       <outline type="rss" text="Edinburgh Live" title="Edinburgh Live" xmlUrl="https://www.edinburghlive.co.uk/?service=rss" htmlUrl="https://www.edinburghlive.co.uk/"/>
-      <outline type="rss" text="Edinburgh News" title="Edinburgh News" xmlUrl="https://www.edinburghnews.scotsman.com/rss" htmlUrl="https://www.edinburghnews.scotsman.com/"/>
+      <outline type="rss" text="Edinburgh News" title="Edinburgh News" xmlUrl="https://www.edinburghnews.scotsman.com/news/rss" htmlUrl="https://www.edinburghnews.scotsman.com/"/>
       <outline type="rss" text="Fife Today" title="Fife Today" xmlUrl="https://www.fifetoday.co.uk/rss" htmlUrl="https://www.fifetoday.co.uk/"/>
       <outline type="rss" text="Midlothian View" title="Midlothian View" xmlUrl="https://midlothianview.com/feed" htmlUrl="https://midlothianview.com/"/>
       <outline type="rss" text="The Edinburgh Reporter" title="The Edinburgh Reporter" xmlUrl="https://theedinburghreporter.co.uk/feed/" htmlUrl="https://theedinburghreporter.co.uk/"/>
@@ -72,7 +72,7 @@
     <outline text="Regional: Tayside &amp; Central" title="Regional: Tayside &amp; Central">
       <outline type="rss" text="Alloa and Hillfoots Advertiser" title="Alloa and Hillfoots Advertiser" xmlUrl="https://www.alloaadvertiser.com/news/rss/" htmlUrl="https://www.alloaadvertiser.com/"/>
       <outline type="rss" text="BBC News Tayside &amp; Central" title="BBC News Tayside &amp; Central" xmlUrl="https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml" htmlUrl="https://www.bbc.co.uk/news/scotland/tayside_and_central"/>
-      <outline type="rss" text="Falkirk Herald" title="Falkirk Herald" xmlUrl="https://www.falkirkherald.co.uk/rss" htmlUrl="https://www.falkirkherald.co.uk/"/>
+      <outline type="rss" text="Falkirk Herald" title="Falkirk Herald" xmlUrl="https://www.falkirkherald.co.uk/news/rss" htmlUrl="https://www.falkirkherald.co.uk/"/>
       <outline type="rss" text="Stirling News" title="Stirling News" xmlUrl="https://www.stirlingnews.co.uk/news/rss/" htmlUrl="https://www.stirlingnews.co.uk/"/>
       <outline type="rss" text="The Courier" title="The Courier" xmlUrl="https://www.thecourier.co.uk/feed/" htmlUrl="https://www.thecourier.co.uk/"/>
     </outline>
@@ -93,6 +93,22 @@
       <outline type="rss" text="STV News Crime" title="STV News Crime" xmlUrl="https://news.stv.tv/topic/crime/feed" htmlUrl="https://news.stv.tv/topic/crime"/>
       <outline type="rss" text="The Courier Courts" title="The Courier Courts" xmlUrl="https://www.thecourier.co.uk/category/news/courts/feed/" htmlUrl="https://www.thecourier.co.uk/category/news/courts/"/>
       <outline type="rss" text="The Herald Crime &amp; Courts" title="The Herald Crime &amp; Courts" xmlUrl="https://www.heraldscotland.com/news/crime/rss/" htmlUrl="https://www.heraldscotland.com/news/crime/"/>
+    </outline>
+    <outline text="Public Services" title="Public Services">
+      <outline type="rss" text="City of Edinburgh Council" title="City of Edinburgh Council" xmlUrl="https://www.edinburgh.gov.uk/rss/news" htmlUrl="https://www.edinburgh.gov.uk/news"/>
+      <outline type="rss" text="Highland Council" title="Highland Council" xmlUrl="https://www.highland.gov.uk/rss/news" htmlUrl="https://www.highland.gov.uk/news"/>
+      <outline type="rss" text="NHS Greater Glasgow and Clyde" title="NHS Greater Glasgow and Clyde" xmlUrl="https://www.nhsggc.scot/feed/" htmlUrl="https://www.nhsggc.scot/"/>
+      <outline type="rss" text="NHS Lanarkshire" title="NHS Lanarkshire" xmlUrl="https://www.nhslanarkshire.scot.nhs.uk/feed/" htmlUrl="https://www.nhslanarkshire.scot.nhs.uk/"/>
+      <outline type="rss" text="NHS Lothian" title="NHS Lothian" xmlUrl="https://news.nhslothian.scot/feed/" htmlUrl="https://news.nhslothian.scot/"/>
+      <outline type="rss" text="North Lanarkshire Council" title="North Lanarkshire Council" xmlUrl="https://www.northlanarkshire.gov.uk/news/rss.xml" htmlUrl="https://www.northlanarkshire.gov.uk/news"/>
+    </outline>
+    <outline text="Weather Warnings" title="Weather Warnings">
+      <outline type="rss" text="Met Office: Central, Tayside &amp; Fife" title="Met Office: Central, Tayside &amp; Fife" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ta" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
+      <outline type="rss" text="Met Office: Grampian" title="Met Office: Grampian" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/gr" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
+      <outline type="rss" text="Met Office: Highlands &amp; Eilean Siar" title="Met Office: Highlands &amp; Eilean Siar" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/he" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
+      <outline type="rss" text="Met Office: Lothian, Borders &amp; Dumfries" title="Met Office: Lothian, Borders &amp; Dumfries" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/dg" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
+      <outline type="rss" text="Met Office: Orkney &amp; Shetland" title="Met Office: Orkney &amp; Shetland" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/os" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
+      <outline type="rss" text="Met Office: Strathclyde" title="Met Office: Strathclyde" xmlUrl="https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/st" htmlUrl="https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"/>
     </outline>
     <outline text="Business &amp; Technology" title="Business &amp; Technology">
       <outline type="rss" text="Daily Business" title="Daily Business" xmlUrl="https://dailybusinessgroup.co.uk/feed/" htmlUrl="https://dailybusinessgroup.co.uk/"/>
