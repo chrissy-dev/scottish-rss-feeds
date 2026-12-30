@@ -38,8 +38,8 @@ end
 opml << "  </body>\n</opml>\n"
 
 list = categories.map do |c|
-  rows = c["feeds"].map { |f| "- [#{f["name"]}](#{f["site"]}) ([RSS](#{f["url"]}))" }
-  "## #{c["category"]}\n\n#{rows.join("\n")}\n"
+  rows = c["feeds"].map { |f| "| [#{f["name"].gsub("|", "\\|")}](#{f["site"]}) | <#{f["url"]}> |" }
+  "## #{c["category"]}\n\n| Source | RSS feed |\n| --- | --- |\n#{rows.join("\n")}\n"
 end.join("\n")
 
 readme = File.read("README.md")
