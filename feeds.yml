@@ -1,162 +1,163 @@
 # Source of truth for the feed list. After editing, run: ruby scripts/build.rb
 # One category per feed. Topic beats place: a Glasgow football feed goes in Sport.
+# icon is optional: a link to the source's own apple-touch-icon or favicon, shown in the README.
 # Add may_be_empty: true to feeds that often have no items, such as weather warnings.
 
 - category: National
   feeds:
-    - { name: BBC News Scotland, site: "https://www.bbc.co.uk/news/scotland", url: "https://feeds.bbci.co.uk/news/scotland/rss.xml" }
-    - { name: Daily Record, site: "https://www.dailyrecord.co.uk/", url: "https://www.dailyrecord.co.uk/?service=rss" }
-    - { name: Scottish Daily Express, site: "https://www.scottishdailyexpress.co.uk/", url: "https://www.scottishdailyexpress.co.uk/?service=rss" }
-    - { name: STV News, site: "https://news.stv.tv/", url: "https://news.stv.tv/feed" }
-    - { name: The Ferret, site: "https://www.theferret.scot/", url: "https://www.theferret.scot/latest/rss/" }
-    - { name: The Herald, site: "https://www.heraldscotland.com/", url: "https://www.heraldscotland.com/news/rss/" }
-    - { name: The National, site: "https://www.thenational.scot/", url: "https://www.thenational.scot/news/rss/" }
+    - { name: BBC News Scotland, site: "https://www.bbc.co.uk/news/scotland", url: "https://feeds.bbci.co.uk/news/scotland/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Daily Record, site: "https://www.dailyrecord.co.uk/", url: "https://www.dailyrecord.co.uk/?service=rss", icon: "https://www.dailyrecord.co.uk/favicon.ico" }
+    - { name: Scottish Daily Express, site: "https://www.scottishdailyexpress.co.uk/", url: "https://www.scottishdailyexpress.co.uk/?service=rss", icon: "https://www.scottishdailyexpress.co.uk/favicon.ico" }
+    - { name: STV News, site: "https://news.stv.tv/", url: "https://news.stv.tv/feed", icon: "https://news.stv.tv/wp-content/themes/stvnews/static/images/favicons/apple-touch-icon.png" }
+    - { name: The Ferret, site: "https://www.theferret.scot/", url: "https://www.theferret.scot/latest/rss/", icon: "https://storage.ghost.io/c/2d/e2/2de2844d-80a7-4c7b-8025-6f1f39724aa6/content/images/size/w256h256/2025/11/TheFerret_Favicon_White-1.png" }
+    - { name: The Herald, site: "https://www.heraldscotland.com/", url: "https://www.heraldscotland.com/news/rss/", icon: "https://www.heraldscotland.com/resources/images/5752179/" }
+    - { name: The National, site: "https://www.thenational.scot/", url: "https://www.thenational.scot/news/rss/", icon: "https://www.thenational.scot/resources/images/17401921/" }
     - { name: The Scotsman, site: "https://www.scotsman.com/", url: "https://www.scotsman.com/news/rss" }
     - { name: The Scottish Sun, site: "https://www.thescottishsun.co.uk/", url: "https://www.thescottishsun.co.uk/feed/" }
 
 - category: "Regional: Edinburgh, Fife & East"
   feeds:
-    - { name: "BBC News Edinburgh, Fife & East", site: "https://www.bbc.co.uk/news/scotland/edinburgh_east_and_fife", url: "https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml" }
-    - { name: Broughton Spurtle, site: "https://www.broughtonspurtle.org.uk/", url: "https://www.broughtonspurtle.org.uk/rss.xml" }
-    - { name: Central Fife Times, site: "https://www.centralfifetimes.com/", url: "https://www.centralfifetimes.com/news/rss/" }
-    - { name: Dunfermline Press, site: "https://www.dunfermlinepress.com/", url: "https://www.dunfermlinepress.com/news/rss/" }
-    - { name: East Lothian Courier, site: "https://www.eastlothiancourier.com/", url: "https://www.eastlothiancourier.com/news/rss/" }
-    - { name: Edinburgh Live, site: "https://www.edinburghlive.co.uk/", url: "https://www.edinburghlive.co.uk/?service=rss" }
+    - { name: "BBC News Edinburgh, Fife & East", site: "https://www.bbc.co.uk/news/scotland/edinburgh_east_and_fife", url: "https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Broughton Spurtle, site: "https://www.broughtonspurtle.org.uk/", url: "https://www.broughtonspurtle.org.uk/rss.xml", icon: "https://www.broughtonspurtle.org.uk/sites/broughtonspurtle.org.uk/files/spurtle_favicon.ico" }
+    - { name: Central Fife Times, site: "https://www.centralfifetimes.com/", url: "https://www.centralfifetimes.com/news/rss/", icon: "https://www.centralfifetimes.com/resources/images/17394451/" }
+    - { name: Dunfermline Press, site: "https://www.dunfermlinepress.com/", url: "https://www.dunfermlinepress.com/news/rss/", icon: "https://www.dunfermlinepress.com/resources/images/17395836/" }
+    - { name: East Lothian Courier, site: "https://www.eastlothiancourier.com/", url: "https://www.eastlothiancourier.com/news/rss/", icon: "https://www.eastlothiancourier.com/resources/images/17395989/" }
+    - { name: Edinburgh Live, site: "https://www.edinburghlive.co.uk/", url: "https://www.edinburghlive.co.uk/?service=rss", icon: "https://www.edinburghlive.co.uk/apple-touch-icon.png" }
     - { name: Edinburgh News, site: "https://www.edinburghnews.scotsman.com/", url: "https://www.edinburghnews.scotsman.com/news/rss" }
     - { name: Fife Today, site: "https://www.fifetoday.co.uk/", url: "https://www.fifetoday.co.uk/rss" }
-    - { name: Midlothian View, site: "https://midlothianview.com/", url: "https://midlothianview.com/feed" }
-    - { name: The Edinburgh Reporter, site: "https://theedinburghreporter.co.uk/", url: "https://theedinburghreporter.co.uk/feed/" }
+    - { name: Midlothian View, site: "https://midlothianview.com/", url: "https://midlothianview.com/feed", icon: "https://midlothianview.com/wp-content/uploads/cropped-midlothian-view-identity-180x180.jpg" }
+    - { name: The Edinburgh Reporter, site: "https://theedinburghreporter.co.uk/", url: "https://theedinburghreporter.co.uk/feed/", icon: "https://theedinburghreporter.co.uk/wp-content/uploads/2022/10/152x152-ios.png" }
 
 - category: "Regional: Glasgow & West"
   feeds:
-    - { name: Ayr Advertiser, site: "https://www.ayradvertiser.com/", url: "https://www.ayradvertiser.com/news/rss/" }
-    - { name: BBC News Glasgow & West, site: "https://www.bbc.co.uk/news/scotland/glasgow_and_west", url: "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml" }
-    - { name: Clydebank Post, site: "https://www.clydebankpost.co.uk/", url: "https://www.clydebankpost.co.uk/news/rss/" }
-    - { name: Cumnock Chronicle, site: "https://www.cumnockchronicle.com/", url: "https://www.cumnockchronicle.com/news/rss/" }
-    - { name: Dumbarton and Vale of Leven Reporter, site: "https://www.dumbartonreporter.co.uk/", url: "https://www.dumbartonreporter.co.uk/news/rss/" }
-    - { name: East Renfrewshire News, site: "https://www.eastrennews.co.uk/", url: "https://www.eastrennews.co.uk/news/rss/" }
-    - { name: Glasgow Live, site: "https://www.glasgowlive.co.uk/", url: "https://www.glasgowlive.co.uk/?service=rss" }
-    - { name: Glasgow Times, site: "https://www.glasgowtimes.co.uk/", url: "https://www.glasgowtimes.co.uk/news/rss/" }
+    - { name: Ayr Advertiser, site: "https://www.ayradvertiser.com/", url: "https://www.ayradvertiser.com/news/rss/", icon: "https://www.ayradvertiser.com/resources/images/17391260/" }
+    - { name: BBC News Glasgow & West, site: "https://www.bbc.co.uk/news/scotland/glasgow_and_west", url: "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Clydebank Post, site: "https://www.clydebankpost.co.uk/", url: "https://www.clydebankpost.co.uk/news/rss/", icon: "https://www.clydebankpost.co.uk/resources/images/17394682/" }
+    - { name: Cumnock Chronicle, site: "https://www.cumnockchronicle.com/", url: "https://www.cumnockchronicle.com/news/rss/", icon: "https://www.cumnockchronicle.com/resources/images/17370641/" }
+    - { name: Dumbarton and Vale of Leven Reporter, site: "https://www.dumbartonreporter.co.uk/", url: "https://www.dumbartonreporter.co.uk/news/rss/", icon: "https://www.dumbartonreporter.co.uk/resources/images/17395791/" }
+    - { name: East Renfrewshire News, site: "https://www.eastrennews.co.uk/", url: "https://www.eastrennews.co.uk/news/rss/", icon: "https://www.eastrennews.co.uk/resources/images/17391283/" }
+    - { name: Glasgow Live, site: "https://www.glasgowlive.co.uk/", url: "https://www.glasgowlive.co.uk/?service=rss", icon: "https://www.glasgowlive.co.uk/apple-touch-icon.png" }
+    - { name: Glasgow Times, site: "https://www.glasgowtimes.co.uk/", url: "https://www.glasgowtimes.co.uk/news/rss/", icon: "https://www.glasgowtimes.co.uk/resources/images/17396486/" }
     - { name: GlasgowWorld, site: "https://www.glasgowworld.com/", url: "https://www.glasgowworld.com/rss" }
-    - { name: Greenock Telegraph, site: "https://www.greenocktelegraph.co.uk/", url: "https://www.greenocktelegraph.co.uk/news/rss/" }
-    - { name: Helensburgh Advertiser, site: "https://www.helensburghadvertiser.co.uk/", url: "https://www.helensburghadvertiser.co.uk/news/rss/" }
-    - { name: Irvine Times, site: "https://www.irvinetimes.com/", url: "https://www.irvinetimes.com/news/rss/" }
-    - { name: Largs and Millport Weekly News, site: "https://www.largsandmillportnews.com/", url: "https://www.largsandmillportnews.com/news/rss/" }
-    - { name: The Gazette (Paisley), site: "https://www.the-gazette.co.uk/", url: "https://www.the-gazette.co.uk/news/rss/" }
+    - { name: Greenock Telegraph, site: "https://www.greenocktelegraph.co.uk/", url: "https://www.greenocktelegraph.co.uk/news/rss/", icon: "https://www.greenocktelegraph.co.uk/resources/images/17396585/" }
+    - { name: Helensburgh Advertiser, site: "https://www.helensburghadvertiser.co.uk/", url: "https://www.helensburghadvertiser.co.uk/news/rss/", icon: "https://www.helensburghadvertiser.co.uk/resources/images/17396940/" }
+    - { name: Irvine Times, site: "https://www.irvinetimes.com/", url: "https://www.irvinetimes.com/news/rss/", icon: "https://www.irvinetimes.com/resources/images/17397349/" }
+    - { name: Largs and Millport Weekly News, site: "https://www.largsandmillportnews.com/", url: "https://www.largsandmillportnews.com/news/rss/", icon: "https://www.largsandmillportnews.com/resources/images/17398573/" }
+    - { name: The Gazette (Paisley), site: "https://www.the-gazette.co.uk/", url: "https://www.the-gazette.co.uk/news/rss/", icon: "https://www.the-gazette.co.uk/resources/images/17401698/" }
 
 - category: "Regional: Highlands & Islands"
   feeds:
-    - { name: BBC News Highlands & Islands, site: "https://www.bbc.co.uk/news/scotland/highlands_and_islands", url: "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml" }
-    - { name: Inverness Courier, site: "https://www.inverness-courier.co.uk/", url: "https://www.inverness-courier.co.uk/_api/rss/inverness-news-feed.xml" }
-    - { name: John O'Groat Journal, site: "https://www.johnogroat-journal.co.uk/", url: "https://www.johnogroat-journal.co.uk/_api/rss/john-ogroat-news.xml" }
-    - { name: Northern Times, site: "https://www.northern-times.co.uk/", url: "https://www.northern-times.co.uk/_api/rss/northern-times-news.xml" }
-    - { name: Ross-shire Journal, site: "https://www.ross-shirejournal.co.uk/", url: "https://www.ross-shirejournal.co.uk/_api/rss/ross-shire-news-feed.xml" }
-    - { name: Strathspey Herald, site: "https://www.strathspey-herald.co.uk/", url: "https://www.strathspey-herald.co.uk/_api/rss/strathspey-news-feed.xml" }
-    - { name: The Highland Times, site: "https://thehighlandtimes.com/", url: "https://thehighlandtimes.com/feed/" }
-    - { name: West Coast Today (Oban Times), site: "https://www.westcoasttoday.co.uk/", url: "https://www.westcoasttoday.co.uk/feed/" }
+    - { name: BBC News Highlands & Islands, site: "https://www.bbc.co.uk/news/scotland/highlands_and_islands", url: "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Inverness Courier, site: "https://www.inverness-courier.co.uk/", url: "https://www.inverness-courier.co.uk/_api/rss/inverness-news-feed.xml", icon: "https://www.inverness-courier.co.uk/apple-touch-icon.png" }
+    - { name: John O'Groat Journal, site: "https://www.johnogroat-journal.co.uk/", url: "https://www.johnogroat-journal.co.uk/_api/rss/john-ogroat-news.xml", icon: "https://www.johnogroat-journal.co.uk/apple-touch-icon.png" }
+    - { name: Northern Times, site: "https://www.northern-times.co.uk/", url: "https://www.northern-times.co.uk/_api/rss/northern-times-news.xml", icon: "https://www.northern-times.co.uk/apple-touch-icon.png" }
+    - { name: Ross-shire Journal, site: "https://www.ross-shirejournal.co.uk/", url: "https://www.ross-shirejournal.co.uk/_api/rss/ross-shire-news-feed.xml", icon: "https://www.ross-shirejournal.co.uk/apple-touch-icon.png" }
+    - { name: Strathspey Herald, site: "https://www.strathspey-herald.co.uk/", url: "https://www.strathspey-herald.co.uk/_api/rss/strathspey-news-feed.xml", icon: "https://www.strathspey-herald.co.uk/apple-touch-icon.png" }
+    - { name: The Highland Times, site: "https://thehighlandtimes.com/", url: "https://thehighlandtimes.com/feed/", icon: "https://thehighlandtimes.com/wp-content/uploads/2019/11/cropped-cropped-cropped-Logo_IconHigh_Res-3-1-180x180.jpg" }
+    - { name: West Coast Today (Oban Times), site: "https://www.westcoasttoday.co.uk/", url: "https://www.westcoasttoday.co.uk/feed/", icon: "https://d2zr548cf6pkkj.cloudfront.net/AcuCustom/Sitename/Icon/Favorite/apple-touch-icon.png" }
 
 - category: "Regional: North East, Orkney & Shetland"
   feeds:
-    - { name: "BBC News North East, Orkney & Shetland", site: "https://www.bbc.co.uk/news/scotland/north_east_orkney_and_shetland", url: "https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml" }
-    - { name: Grampian Online, site: "https://www.grampianonline.co.uk/", url: "https://www.grampianonline.co.uk/_api/rss/grampian-news-feed.xml" }
-    - { name: Northern Scot, site: "https://www.northern-scot.co.uk/", url: "https://www.northern-scot.co.uk/_api/rss/northern-scot-news-feed.xml" }
-    - { name: Press and Journal, site: "https://www.pressandjournal.co.uk/", url: "https://www.pressandjournal.co.uk/feed/" }
-    - { name: Shetland News, site: "https://www.shetnews.co.uk/", url: "https://www.shetnews.co.uk/feed/" }
-    - { name: The Orcadian, site: "https://orcadian.co.uk/", url: "https://orcadian.co.uk/feed/" }
-    - { name: The Orkney News, site: "https://theorkneynews.scot/", url: "https://theorkneynews.scot/feed/" }
-    - { name: The Shetland Times, site: "https://www.shetlandtimes.co.uk/", url: "https://www.shetlandtimes.co.uk/_api/rss/shetland-news-feed.xml" }
+    - { name: "BBC News North East, Orkney & Shetland", site: "https://www.bbc.co.uk/news/scotland/north_east_orkney_and_shetland", url: "https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Grampian Online, site: "https://www.grampianonline.co.uk/", url: "https://www.grampianonline.co.uk/_api/rss/grampian-news-feed.xml", icon: "https://www.grampianonline.co.uk/apple-touch-icon.png" }
+    - { name: Northern Scot, site: "https://www.northern-scot.co.uk/", url: "https://www.northern-scot.co.uk/_api/rss/northern-scot-news-feed.xml", icon: "https://www.northern-scot.co.uk/apple-touch-icon.png" }
+    - { name: Press and Journal, site: "https://www.pressandjournal.co.uk/", url: "https://www.pressandjournal.co.uk/feed/", icon: "https://wpcluster.dctdigital.com/pressandjournal/wp-content/uploads/sites/2/2016/11/cropped-favicon-180x180.png" }
+    - { name: Shetland News, site: "https://www.shetnews.co.uk/", url: "https://www.shetnews.co.uk/feed/", icon: "https://www.shetnews.co.uk/icons/apple-touch-icon-180x180.png" }
+    - { name: The Orcadian, site: "https://orcadian.co.uk/", url: "https://orcadian.co.uk/feed/", icon: "https://orcadian.co.uk/wp-content/uploads/2016/08/cropped-favicon-180x180.png" }
+    - { name: The Orkney News, site: "https://theorkneynews.scot/", url: "https://theorkneynews.scot/feed/", icon: "https://i0.wp.com/theorkneynews.scot/wp-content/uploads/2017/01/the-orkney-news-dragon-logo.jpeg?fit=180%2C180&ssl=1" }
+    - { name: The Shetland Times, site: "https://www.shetlandtimes.co.uk/", url: "https://www.shetlandtimes.co.uk/_api/rss/shetland-news-feed.xml", icon: "https://www.shetlandtimes.co.uk/apple-touch-icon.png" }
 
 - category: "Regional: South"
   feeds:
-    - { name: BBC News South Scotland, site: "https://www.bbc.co.uk/news/scotland/south_scotland", url: "https://feeds.bbci.co.uk/news/scotland/south_scotland/rss.xml" }
-    - { name: Border Telegraph, site: "https://www.bordertelegraph.com/", url: "https://www.bordertelegraph.com/news/rss/" }
+    - { name: BBC News South Scotland, site: "https://www.bbc.co.uk/news/scotland/south_scotland", url: "https://feeds.bbci.co.uk/news/scotland/south_scotland/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Border Telegraph, site: "https://www.bordertelegraph.com/", url: "https://www.bordertelegraph.com/news/rss/", icon: "https://www.bordertelegraph.com/resources/images/17393140/" }
     - { name: "DGWGO (Dumfries & Galloway)", site: "https://www.dgwgo.com/", url: "https://www.dgwgo.com/feed/" }
-    - { name: Peeblesshire News, site: "https://www.peeblesshirenews.com/", url: "https://www.peeblesshirenews.com/news/rss/" }
+    - { name: Peeblesshire News, site: "https://www.peeblesshirenews.com/", url: "https://www.peeblesshirenews.com/news/rss/", icon: "https://www.peeblesshirenews.com/resources/images/17399390/" }
 
 - category: "Regional: Tayside & Central"
   feeds:
-    - { name: Alloa and Hillfoots Advertiser, site: "https://www.alloaadvertiser.com/", url: "https://www.alloaadvertiser.com/news/rss/" }
-    - { name: BBC News Tayside & Central, site: "https://www.bbc.co.uk/news/scotland/tayside_and_central", url: "https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml" }
+    - { name: Alloa and Hillfoots Advertiser, site: "https://www.alloaadvertiser.com/", url: "https://www.alloaadvertiser.com/news/rss/", icon: "https://www.alloaadvertiser.com/resources/images/17390995/" }
+    - { name: BBC News Tayside & Central, site: "https://www.bbc.co.uk/news/scotland/tayside_and_central", url: "https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
     - { name: Falkirk Herald, site: "https://www.falkirkherald.co.uk/", url: "https://www.falkirkherald.co.uk/news/rss" }
-    - { name: Stirling News, site: "https://www.stirlingnews.co.uk/", url: "https://www.stirlingnews.co.uk/news/rss/" }
-    - { name: The Courier, site: "https://www.thecourier.co.uk/", url: "https://www.thecourier.co.uk/feed/" }
+    - { name: Stirling News, site: "https://www.stirlingnews.co.uk/", url: "https://www.stirlingnews.co.uk/news/rss/", icon: "https://www.stirlingnews.co.uk/resources/images/17400890/" }
+    - { name: The Courier, site: "https://www.thecourier.co.uk/", url: "https://www.thecourier.co.uk/feed/", icon: "https://wpcluster.dctdigital.com/thecourier/wp-content/uploads/sites/12/2016/12/cropped-icon_the-courier-180x180.jpg" }
 
 - category: Politics
   feeds:
-    - { name: BBC Scotland Politics, site: "https://www.bbc.co.uk/news/scotland/scotland_politics", url: "https://feeds.bbci.co.uk/news/scotland/scotland_politics/rss.xml" }
-    - { name: Bella Caledonia, site: "https://bellacaledonia.org.uk/", url: "https://bellacaledonia.org.uk/feed/" }
-    - { name: Daily Record Politics, site: "https://www.dailyrecord.co.uk/news/politics/", url: "https://www.dailyrecord.co.uk/news/politics/?service=rss" }
-    - { name: Enlighten, site: "https://www.enlighten.scot/", url: "https://www.enlighten.scot/feed/" }
-    - { name: SPICe Spotlight (Scottish Parliament research), site: "https://spice-spotlight.scot/", url: "https://spice-spotlight.scot/feed/" }
-    - { name: STV News Politics, site: "https://news.stv.tv/section/politics", url: "https://news.stv.tv/section/politics/feed" }
-    - { name: The Herald Politics, site: "https://www.heraldscotland.com/politics/", url: "https://www.heraldscotland.com/politics/rss/" }
-    - { name: The National Politics, site: "https://www.thenational.scot/politics/", url: "https://www.thenational.scot/politics/rss/" }
+    - { name: BBC Scotland Politics, site: "https://www.bbc.co.uk/news/scotland/scotland_politics", url: "https://feeds.bbci.co.uk/news/scotland/scotland_politics/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Bella Caledonia, site: "https://bellacaledonia.org.uk/", url: "https://bellacaledonia.org.uk/feed/", icon: "https://bellacaledonia.org.uk/wp-content/uploads/2022/08/bella-caledonia-logo-rupture-icon-2021.png" }
+    - { name: Daily Record Politics, site: "https://www.dailyrecord.co.uk/news/politics/", url: "https://www.dailyrecord.co.uk/news/politics/?service=rss", icon: "https://www.dailyrecord.co.uk/favicon.ico" }
+    - { name: Enlighten, site: "https://www.enlighten.scot/", url: "https://www.enlighten.scot/feed/", icon: "https://media.enlighten.scot/uploads/fbrfg/apple-touch-icon.png" }
+    - { name: SPICe Spotlight (Scottish Parliament research), site: "https://spice-spotlight.scot/", url: "https://spice-spotlight.scot/feed/", icon: "https://i0.wp.com/spice-spotlight.scot/wp-content/uploads/2017/12/cropped-scottishparliament_13599031642-2-2.jpg" }
+    - { name: STV News Politics, site: "https://news.stv.tv/section/politics", url: "https://news.stv.tv/section/politics/feed", icon: "https://news.stv.tv/wp-content/themes/stvnews/static/images/favicons/apple-touch-icon.png" }
+    - { name: The Herald Politics, site: "https://www.heraldscotland.com/politics/", url: "https://www.heraldscotland.com/politics/rss/", icon: "https://www.heraldscotland.com/resources/images/5752179/" }
+    - { name: The National Politics, site: "https://www.thenational.scot/politics/", url: "https://www.thenational.scot/politics/rss/", icon: "https://www.thenational.scot/resources/images/17401921/" }
     - { name: The Scotsman Politics, site: "https://www.scotsman.com/news/politics", url: "https://www.scotsman.com/news/politics/rss" }
 
 - category: Crime & Justice
   feeds:
-    - { name: Glasgow Live Crime, site: "https://www.glasgowlive.co.uk/all-about/crime", url: "https://www.glasgowlive.co.uk/all-about/crime/?service=rss" }
-    - { name: Press and Journal Crime & Courts, site: "https://www.pressandjournal.co.uk/category/news/crime-courts/", url: "https://www.pressandjournal.co.uk/category/news/crime-courts/feed/" }
-    - { name: STV News Crime, site: "https://news.stv.tv/topic/crime", url: "https://news.stv.tv/topic/crime/feed" }
-    - { name: The Courier Courts, site: "https://www.thecourier.co.uk/category/news/courts/", url: "https://www.thecourier.co.uk/category/news/courts/feed/" }
-    - { name: The Herald Crime & Courts, site: "https://www.heraldscotland.com/news/crime/", url: "https://www.heraldscotland.com/news/crime/rss/" }
+    - { name: Glasgow Live Crime, site: "https://www.glasgowlive.co.uk/all-about/crime", url: "https://www.glasgowlive.co.uk/all-about/crime/?service=rss", icon: "https://www.glasgowlive.co.uk/apple-touch-icon.png" }
+    - { name: Press and Journal Crime & Courts, site: "https://www.pressandjournal.co.uk/category/news/crime-courts/", url: "https://www.pressandjournal.co.uk/category/news/crime-courts/feed/", icon: "https://wpcluster.dctdigital.com/pressandjournal/wp-content/uploads/sites/2/2016/11/cropped-favicon-180x180.png" }
+    - { name: STV News Crime, site: "https://news.stv.tv/topic/crime", url: "https://news.stv.tv/topic/crime/feed", icon: "https://news.stv.tv/wp-content/themes/stvnews/static/images/favicons/apple-touch-icon.png" }
+    - { name: The Courier Courts, site: "https://www.thecourier.co.uk/category/news/courts/", url: "https://www.thecourier.co.uk/category/news/courts/feed/", icon: "https://wpcluster.dctdigital.com/thecourier/wp-content/uploads/sites/12/2016/12/cropped-icon_the-courier-180x180.jpg" }
+    - { name: The Herald Crime & Courts, site: "https://www.heraldscotland.com/news/crime/", url: "https://www.heraldscotland.com/news/crime/rss/", icon: "https://www.heraldscotland.com/resources/images/5752179/" }
 
 - category: Public Services
   feeds:
-    - { name: City of Edinburgh Council, site: "https://www.edinburgh.gov.uk/news", url: "https://www.edinburgh.gov.uk/rss/news" }
-    - { name: Highland Council, site: "https://www.highland.gov.uk/news", url: "https://www.highland.gov.uk/rss/news" }
-    - { name: NHS Greater Glasgow and Clyde, site: "https://www.nhsggc.scot/", url: "https://www.nhsggc.scot/feed/" }
-    - { name: NHS Lanarkshire, site: "https://www.nhslanarkshire.scot.nhs.uk/", url: "https://www.nhslanarkshire.scot.nhs.uk/feed/" }
-    - { name: NHS Lothian, site: "https://news.nhslothian.scot/", url: "https://news.nhslothian.scot/feed/" }
-    - { name: North Lanarkshire Council, site: "https://www.northlanarkshire.gov.uk/news", url: "https://www.northlanarkshire.gov.uk/news/rss.xml" }
+    - { name: City of Edinburgh Council, site: "https://www.edinburgh.gov.uk/news", url: "https://www.edinburgh.gov.uk/rss/news", icon: "https://www.edinburgh.gov.uk/site/images/favicons/apple-touch-icon.png" }
+    - { name: Highland Council, site: "https://www.highland.gov.uk/news", url: "https://www.highland.gov.uk/rss/news", icon: "https://www.highland.gov.uk/site/dist/images/favicons/apple-touch-icon.png" }
+    - { name: NHS Greater Glasgow and Clyde, site: "https://www.nhsggc.scot/", url: "https://www.nhsggc.scot/feed/", icon: "https://www.nhsggc.scot/wp-content/uploads/Logos/cropped-cropped-NHSGGC-logo_square-180x180.png" }
+    - { name: NHS Lanarkshire, site: "https://www.nhslanarkshire.scot.nhs.uk/", url: "https://www.nhslanarkshire.scot.nhs.uk/feed/", icon: "https://www.nhslanarkshire.scot.nhs.uk/wp-content/uploads/2022/09/cropped-NHSL-black-512x512-1-180x180.gif" }
+    - { name: NHS Lothian, site: "https://news.nhslothian.scot/", url: "https://news.nhslothian.scot/feed/", icon: "https://news.nhslothian.scot/apple-touch-icon.png" }
+    - { name: North Lanarkshire Council, site: "https://www.northlanarkshire.gov.uk/news", url: "https://www.northlanarkshire.gov.uk/news/rss.xml", icon: "https://www.northlanarkshire.gov.uk/themes/site/north_lanarkshire/favicon.ico" }
 
 - category: Weather Warnings
   feeds:
-    - { name: "Met Office: Central, Tayside & Fife", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ta", may_be_empty: true }
-    - { name: "Met Office: Grampian", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/gr", may_be_empty: true }
-    - { name: "Met Office: Highlands & Eilean Siar", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/he", may_be_empty: true }
-    - { name: "Met Office: Lothian, Borders & Dumfries", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/dg", may_be_empty: true }
-    - { name: "Met Office: Orkney & Shetland", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/os", may_be_empty: true }
-    - { name: "Met Office: Strathclyde", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/st", may_be_empty: true }
+    - { name: "Met Office: Central, Tayside & Fife", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/ta", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
+    - { name: "Met Office: Grampian", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/gr", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
+    - { name: "Met Office: Highlands & Eilean Siar", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/he", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
+    - { name: "Met Office: Lothian, Borders & Dumfries", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/dg", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
+    - { name: "Met Office: Orkney & Shetland", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/os", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
+    - { name: "Met Office: Strathclyde", site: "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings", url: "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/st", icon: "https://www.metoffice.gov.uk/favicon-dark.png", may_be_empty: true }
 
 - category: Business & Technology
   feeds:
-    - { name: Daily Business, site: "https://dailybusinessgroup.co.uk/", url: "https://dailybusinessgroup.co.uk/feed/" }
-    - { name: DIGIT, site: "https://www.digit.fyi/", url: "https://www.digit.fyi/feed/" }
+    - { name: Daily Business, site: "https://dailybusinessgroup.co.uk/", url: "https://dailybusinessgroup.co.uk/feed/", icon: "https://dailybusinessgroup.co.uk/apple-touch-icon.png" }
+    - { name: DIGIT, site: "https://www.digit.fyi/", url: "https://www.digit.fyi/feed/", icon: "https://www.digit.fyi/wp-content/themes/digit/favicon/apple-touch-icon.png" }
     - { name: Futurescot, site: "https://futurescot.com/", url: "https://futurescot.com/feed/" }
-    - { name: Scottish Business News, site: "https://scottishbusinessnews.net/", url: "https://scottishbusinessnews.net/feed/" }
-    - { name: The Herald Business, site: "https://www.heraldscotland.com/business_hq/", url: "https://www.heraldscotland.com/business_hq/rss/" }
+    - { name: Scottish Business News, site: "https://scottishbusinessnews.net/", url: "https://scottishbusinessnews.net/feed/", icon: "https://scottishbusinessnews.net/wp-content/uploads/2023/10/cropped-SBN_Icon-180x180.png" }
+    - { name: The Herald Business, site: "https://www.heraldscotland.com/business_hq/", url: "https://www.heraldscotland.com/business_hq/rss/", icon: "https://www.heraldscotland.com/resources/images/5752179/" }
     - { name: The Scotsman Business, site: "https://www.scotsman.com/business", url: "https://www.scotsman.com/business/rss" }
 
 - category: Sport
   feeds:
-    - { name: BBC Sport Scotland, site: "https://www.bbc.co.uk/sport/scotland", url: "https://feeds.bbci.co.uk/sport/scotland/rss.xml" }
-    - { name: BBC Sport Scottish Football, site: "https://www.bbc.co.uk/sport/football/scottish", url: "https://feeds.bbci.co.uk/sport/football/scottish/rss.xml" }
-    - { name: Daily Record Sport, site: "https://www.dailyrecord.co.uk/sport/", url: "https://www.dailyrecord.co.uk/sport/?service=rss" }
+    - { name: BBC Sport Scotland, site: "https://www.bbc.co.uk/sport/scotland", url: "https://feeds.bbci.co.uk/sport/scotland/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: BBC Sport Scottish Football, site: "https://www.bbc.co.uk/sport/football/scottish", url: "https://feeds.bbci.co.uk/sport/football/scottish/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Daily Record Sport, site: "https://www.dailyrecord.co.uk/sport/", url: "https://www.dailyrecord.co.uk/sport/?service=rss", icon: "https://www.dailyrecord.co.uk/favicon.ico" }
     - { name: Scottish Athletics, site: "https://www.scottishathletics.org.uk/", url: "https://www.scottishathletics.org.uk/feed/" }
-    - { name: STV Sport, site: "https://news.stv.tv/section/sport", url: "https://news.stv.tv/section/sport/feed" }
-    - { name: The Herald Sport, site: "https://www.heraldscotland.com/sport/", url: "https://www.heraldscotland.com/sport/rss/" }
-    - { name: The National Sport, site: "https://www.thenational.scot/sport/", url: "https://www.thenational.scot/sport/rss/" }
+    - { name: STV Sport, site: "https://news.stv.tv/section/sport", url: "https://news.stv.tv/section/sport/feed", icon: "https://news.stv.tv/wp-content/themes/stvnews/static/images/favicons/apple-touch-icon.png" }
+    - { name: The Herald Sport, site: "https://www.heraldscotland.com/sport/", url: "https://www.heraldscotland.com/sport/rss/", icon: "https://www.heraldscotland.com/resources/images/5752179/" }
+    - { name: The National Sport, site: "https://www.thenational.scot/sport/", url: "https://www.thenational.scot/sport/rss/", icon: "https://www.thenational.scot/resources/images/17401921/" }
     - { name: The Scotsman Sport, site: "https://www.scotsman.com/sport", url: "https://www.scotsman.com/sport/rss" }
 
 - category: Culture
   feeds:
-    - { name: Books from Scotland, site: "https://booksfromscotland.com/", url: "https://booksfromscotland.com/feed/" }
-    - { name: Corr Blimey, site: "https://corrblimey.uk/", url: "https://corrblimey.uk/feed/" }
-    - { name: Scottish Field, site: "https://www.scottishfield.co.uk/", url: "https://www.scottishfield.co.uk/feed/" }
-    - { name: SNACK, site: "https://snackmag.co.uk/", url: "https://snackmag.co.uk/feed/" }
-    - { name: The National Culture, site: "https://www.thenational.scot/culture/", url: "https://www.thenational.scot/culture/rss/" }
+    - { name: Books from Scotland, site: "https://booksfromscotland.com/", url: "https://booksfromscotland.com/feed/", icon: "https://booksfromscotland.com/wp-content/uploads/2015/06/booksfromscotland-logo-tartan-188x188.png" }
+    - { name: Corr Blimey, site: "https://corrblimey.uk/", url: "https://corrblimey.uk/feed/", icon: "https://i0.wp.com/corrblimey.uk/wp-content/uploads/2019/04/cropped-corr-blimey-2.png" }
+    - { name: Scottish Field, site: "https://www.scottishfield.co.uk/", url: "https://www.scottishfield.co.uk/feed/", icon: "https://www.scottishfield.co.uk/wp-content/uploads/2024/02/favicon.ico" }
+    - { name: SNACK, site: "https://snackmag.co.uk/", url: "https://snackmag.co.uk/feed/", icon: "https://snackmag.co.uk/wp-content/uploads/2026/03/SNACK-logo-2026-black-e1784772172424.png" }
+    - { name: The National Culture, site: "https://www.thenational.scot/culture/", url: "https://www.thenational.scot/culture/rss/", icon: "https://www.thenational.scot/resources/images/17401921/" }
 
 - category: Environment & Outdoors
   feeds:
-    - { name: Scotland's Nature (NatureScot), site: "https://scotlandsnature.wordpress.com/", url: "https://scotlandsnature.wordpress.com/feed/" }
-    - { name: Scottish Wildlife Trust, site: "https://scottishwildlifetrust.org.uk/", url: "https://scottishwildlifetrust.org.uk/feed/" }
-    - { name: ScotWays, site: "https://scotways.com/", url: "https://scotways.com/feed/" }
-    - { name: Trees for Life, site: "https://treesforlife.org.uk/", url: "https://treesforlife.org.uk/feed/" }
+    - { name: Scotland's Nature (NatureScot), site: "https://scotlandsnature.wordpress.com/", url: "https://scotlandsnature.wordpress.com/feed/", icon: "https://scotlandsnature.wordpress.com/wp-content/uploads/2022/08/cropped-social-media-logo.jpg" }
+    - { name: Scottish Wildlife Trust, site: "https://scottishwildlifetrust.org.uk/", url: "https://scottishwildlifetrust.org.uk/feed/", icon: "https://scottishwildlifetrust.org.uk/apple-touch-icon.png" }
+    - { name: ScotWays, site: "https://scotways.com/", url: "https://scotways.com/feed/", icon: "https://scotways.com/wp-content/uploads/2021/12/ScotWays-Favicon.png" }
+    - { name: Trees for Life, site: "https://treesforlife.org.uk/", url: "https://treesforlife.org.uk/feed/", icon: "https://treesforlife.org.uk/wp-content/uploads/2021/02/cropped-Green-favicon-white-circle-512-1-180x180.png" }
     - { name: Walkhighlands, site: "https://www.walkhighlands.co.uk/news/", url: "https://www.walkhighlands.co.uk/news/feed/" }
 
 - category: Gaelic
   feeds:
-    - { name: BBC Naidheachdan, site: "https://www.bbc.co.uk/naidheachdan", url: "https://feeds.bbci.co.uk/naidheachdan/rss.xml" }
-    - { name: Bòrd na Gàidhlig, site: "https://www.gaidhlig.scot/gd/", url: "https://www.gaidhlig.scot/gd/feed/" }
-    - { name: Sabhal Mòr Ostaig, site: "https://www.smo.uhi.ac.uk/", url: "https://www.smo.uhi.ac.uk/feed/" }
+    - { name: BBC Naidheachdan, site: "https://www.bbc.co.uk/naidheachdan", url: "https://feeds.bbci.co.uk/naidheachdan/rss.xml", icon: "https://www.bbc.co.uk/apple-touch-icon.png" }
+    - { name: Bòrd na Gàidhlig, site: "https://www.gaidhlig.scot/gd/", url: "https://www.gaidhlig.scot/gd/feed/", icon: "https://www.gaidhlig.scot/wp-content/uploads/2021/02/bng-icon-320x320.png" }
+    - { name: Sabhal Mòr Ostaig, site: "https://www.smo.uhi.ac.uk/", url: "https://www.smo.uhi.ac.uk/feed/", icon: "https://b2480852.assetcdn.net/2.0/2480852/wp-content/uploads/2025/08/cropped-Teal-logo-transparent-1-180x180.png" }

@@ -14,7 +14,7 @@ feeds = categories.flat_map { |c| c["feeds"] }
 feeds.each do |f|
   missing = %w[name site url].reject { |k| f[k].to_s.strip != "" }
   abort "Missing #{missing.join(', ')} in: #{f}" if missing.any?
-  bad = f.values_at("site", "url").grep_v(%r{\Ahttps?://[^\s/]+\.[^\s/]+/?\S*\z})
+  bad = f.values_at("site", "url", "icon").compact.grep_v(%r{\Ahttps?://[^\s/]+\.[^\s/]+/?\S*\z})
   abort "Malformed URL for #{f["name"]}: #{bad.join(', ')}" if bad.any?
 end
 { "category" => categories.map { |c| c["category"] }, "feed URL" => feeds.map { |f| f["url"] } }.each do |label, values|
@@ -38,7 +38,10 @@ end
 opml << "  </body>\n</opml>\n"
 
 list = categories.map do |c|
-  rows = c["feeds"].map { |f| "| [#{f["name"].gsub("|", "\\|")}](#{f["site"]}) | <#{f["url"]}> |" }
+  rows = c["feeds"].map do |f|
+    icon = %(<img src="#{esc.(f["icon"])}" width="20" alt=""> ) if f["icon"]
+    "| [#{icon}#{f["name"].gsub("|", "\\|")}](#{f["site"]}) | <#{f["url"]}> |"
+  end
   "## #{c["category"]}\n\n| Source | RSS feed |\n| --- | --- |\n#{rows.join("\n")}\n"
 end.join("\n")
 
