@@ -2,11 +2,11 @@
 
 A categorized list of RSS feeds from Scottish news outlets, magazines and organizations.
 
-**To subscribe to everything:** download [`scottish-rss-feeds.opml`](scottish-rss-feeds.opml) and import it into your RSS reader. Each category becomes a folder.
+**To subscribe to everything:** download [`scottish-rss-feeds.opml`](https://github.com/chrissy-dev/scottish-rss-feeds/releases/latest/download/scottish-rss-feeds.opml) and import it into your RSS reader. Each category becomes a folder.
 
-**To pick your own feeds:** [`index.html`](index.html) is a page that makes an OPML file from only the feeds you choose. To try it on your computer, run `python3 -m http.server` in this folder and open <http://localhost:8000>.
+**To pick your own feeds:** tick the ones you want at [chrissy-dev.github.io/scottish-rss-feeds](https://chrissy-dev.github.io/scottish-rss-feeds/) and download your own OPML.
 
-**To suggest a feed:** edit [`feeds.yml`](feeds.yml), then run `ruby scripts/build.rb` to regenerate the OPML and the list below. Run `ruby scripts/check.rb` to test that every feed works. Both scripts need only Ruby 3.1 or later.
+**To suggest a feed:** [open an issue](https://github.com/chrissy-dev/scottish-rss-feeds/issues/new), or edit [`feeds.yml`](feeds.yml), then run `ruby scripts/build.rb` to regenerate the OPML and the list below. Run `ruby scripts/check.rb` to test that every feed works. Both scripts need only Ruby 3.1 or later.
 
 <!-- feeds:start -->
 

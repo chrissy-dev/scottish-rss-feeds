@@ -1,0 +1,88 @@
+# Every push to main rebuilds the OPML, deploys the landing page, and publishes
+# a release if the OPML has changed. Pull requests only run the build.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the OPML and the list
+        run: ruby scripts/build.rb
+
+      - name: Check the generated files were committed
+        run: |
+          if ! git diff --exit-code; then
+            echo "::error::Run 'ruby scripts/build.rb' and commit the result."
+            exit 1
+          fi
+
+      - name: Gather the landing page
+        run: |
+          mkdir site
+          cp -r index.html fonts scottish-rss-feeds.opml site/
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  pages:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+  release:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Release the OPML and the list if the feeds changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          summary=$(ruby scripts/build.rb)
+          cp feeds.yml scottish-rss-feeds.yml
+
+          latest=$(gh release list --limit 1 --json tagName --jq '.[].tagName')
+          if [ -n "$latest" ]; then
+            gh release download "$latest" --pattern scottish-rss-feeds.opml --dir previous
+            if cmp -s previous/scottish-rss-feeds.opml scottish-rss-feeds.opml; then
+              echo "No change since $latest, so there is nothing to release."
+              exit 0
+            fi
+          fi
+
+          date=$(date -u +%Y.%m.%d)
+          gh release create "$date-$GITHUB_RUN_NUMBER" \
+            scottish-rss-feeds.opml scottish-rss-feeds.yml LICENSE \
+            --target "$GITHUB_SHA" \
+            --latest \
+            --title "Scottish RSS Feeds $date" \
+            --notes "$summary." \
+            --generate-notes
